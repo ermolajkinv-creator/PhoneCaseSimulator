@@ -28,7 +28,9 @@ android {
     }
     androidResources.noCompress += "pack"
     defaultConfig {
-        applicationId = "games.signal.collection"
+        val preview = providers.gradleProperty("signalPreview").orNull == "true"
+        applicationId = if (preview) "games.signal.collection.preview" else "games.signal.collection"
+        resValue("string", "signal_app_name", if (preview) "Сигнал · Preview" else "Сигнал")
         minSdk = 23
         targetSdk = 32
         versionCode = 25
