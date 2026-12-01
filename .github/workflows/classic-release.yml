@@ -1,0 +1,24 @@
+name: Publish classic Phone Case Simulator
+on:
+  push:
+    tags: ['classic-winter-v*']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          built=$(gh run view 46737144153 --json headSha --jq .headSha)
+          test "$(gh run view 46737144153 --json conclusion --jq .conclusion)" = success
+          git diff --exit-code "$built" HEAD -- app Signal/android/src/main/java
+          gh run download 46737144153 -n PhoneCaseSimulator-APK -D "$RUNNER_TEMP/classic"
+          cp "$RUNNER_TEMP/classic/app-debug.apk" "$RUNNER_TEMP/PhoneCaseSimulator-Classic.apk"
+          gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/PhoneCaseSimulator-Classic.apk" --verify-tag --latest=false --prerelease --title 'Phone Case Simulator · Classic' --notes 'Оригинальная компактная игра с кейсами и шестью телефонами. Добавлен выбор темы.'
