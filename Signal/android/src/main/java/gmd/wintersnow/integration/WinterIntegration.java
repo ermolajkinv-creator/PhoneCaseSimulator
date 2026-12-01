@@ -66,10 +66,13 @@ public final class WinterIntegration {
         if (draft != null && !draft.isEmpty()) intent.putExtra(Intent.EXTRA_TEXT,draft.substring(0,Math.min(8000,draft.length())));
         try { a.startActivity(intent); }
         catch (ActivityNotFoundException e) {
+            // The preview has its own ID so an existing LocalMind installation and its models survive.
+            try { a.startActivity(intent.setPackage("com.localmind.chat.preview")); return; }
+            catch (ActivityNotFoundException missingPreview) { /* Offer the install screen below. */ }
             new AlertDialog.Builder(a).setTitle("Нужен LocalMind 1.5 или новее")
                 .setMessage("Установите версию с поддержкой запросов из других приложений.")
                 .setNegativeButton("Закрыть",null).setPositiveButton("Открыть на GitHub",(d,w)->{
-                    try { a.startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://github.com/ermolajkinv-creator/LocalMind/releases"))); }
+                    try { a.startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://github.com/ermolajkinv-creator/LocalMind/releases/tag/v1.5-preview.1"))); }
                     catch (ActivityNotFoundException ignored) { android.widget.Toast.makeText(a,"Браузер не найден",0).show(); }
                 }).show();
         }
