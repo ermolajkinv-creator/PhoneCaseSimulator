@@ -1,5 +1,6 @@
 package games.signal.collection
 
+import gmd.wintersnow.integration.WinterIntegration
 import android.app.Activity
 import android.graphics.Color
 import android.os.Bundle
@@ -51,7 +52,24 @@ class MainActivity : Activity() {
         }
         val origin = "https://signal.invalid/"
         val photoPath = Regex("""/art/(?:phone\d+\.webp|case\d+\.png|memory-wave\.png)""")
+        fun applyStyle() {
+            val theme = WinterIntegration.style(this)
+            val color = WinterIntegration.accent(this,false,0xff276955.toInt())
+            val hex = String.format(java.util.Locale.ROOT, "#%06X", color and 0xffffff)
+            game.evaluateJavascript("document.documentElement.dataset.style=" + org.json.JSONObject.quote(theme) +
+                ";document.documentElement.style.setProperty('--winter-accent',"+org.json.JSONObject.quote(hex)+")",null)
+        }
         game.webViewClient = object : WebViewClient() {
+            override fun onPageFinished(view: WebView, url: String) {
+                if (url == origin) applyStyle()
+            }
+            override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
+                if (request.isForMainFrame && request.hasGesture() && view.url == origin &&
+                    request.url.toString() == origin + "preferences") {
+                    WinterIntegration.menu(this@MainActivity, "", ::applyStyle)
+                }
+                return true
+            }
             override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
                 if (request.url.toString() == origin) {
                     return WebResourceResponse("text/html", "UTF-8", assets.open("index.html"))

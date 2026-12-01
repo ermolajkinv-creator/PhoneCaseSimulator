@@ -60,7 +60,7 @@ fun save() {
     try { window.localStorage.setItem(saveKey, listOf(coins, opened, owned.joinToString(","), "RUB", wishes.joinToString(","), encodeHistory()).joinToString("|")) }
     catch (_: Throwable) { storageWarning = true }
 }
-fun art(name: String): String = window.signalArt[name] as String
+fun art(name: String): String = window.signalArt[name] as? String ?: "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22160%22%20height%3D%22160%22%20viewBox%3D%220%200%20160%20160%22%3E%3Crect%20x%3D%2257%22%20y%3D%2216%22%20width%3D%2246%22%20height%3D%2286%22%20rx%3D%228%22%20fill%3D%22none%22%20stroke%3D%22%23718094%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2293%22%20r%3D%222%22%20fill%3D%22%23718094%22%2F%3E%3Ctext%20x%3D%2280%22%20y%3D%22126%22%20font-family%3D%22sans-serif%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22%2357677b%22%3E%D0%A4%D0%BE%D1%82%D0%BE%20%D0%BF%D0%BE%D0%BA%D0%B0%20%D0%BD%D0%B5%D1%82%3C%2Ftext%3E%3C%2Fsvg%3E"
 fun icon(i: Int) = """<span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24">${icons[i]}</svg></span>"""
 fun rarity(phone: Phone): String {
     val extra = if (phone.foldable && phone.tier != foldableTier) " · Раскладушки" else ""
