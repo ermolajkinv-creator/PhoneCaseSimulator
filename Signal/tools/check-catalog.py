@@ -28,5 +28,9 @@ with (root/"web/verified-models.tsv").open() as f:
         i = int(row["album_id"])
         assert names[i-1] == row["model"] and i not in redirects and i not in source_ids
         assert row["source"].startswith("https://github.com/matomo-org/device-detector/blob/")
+        assert re.search(r"/Tests/fixtures/[^/]+\.yml#L[1-9]\d*$", row["source"])
+        assert row["cross_reference"] in {"Google Play", "TAC"} and row["device_code"].strip()
+        if row["cross_reference"] == "TAC":
+            assert re.fullmatch(r"[0-9]{8}", row["device_code"])
         source_ids.add(i)
 print(f"{len(active)} active models, {len(redirects)} redirects, {len(source_ids)} sourced additions, {len(duplicates)} normalized duplicates.")
