@@ -44,8 +44,7 @@ class MainActivity : Activity() {
         }
         val photoCache = try {
             val hashes = assets.open("photo-hashes.bin").use { it.readBytes() }
-            val version = packageManager.getPackageInfo(packageName, 0).versionName
-            val source = URL("https://raw.githubusercontent.com/ermolajkinv-creator/PhoneCaseSimulator/v$version/Signal/android/src/main/assets/art/")
+            val source = URL("https://raw.githubusercontent.com/ermolajkinv-creator/PhoneCaseSimulator/v2.6.0/Signal/android/src/main/assets/art/")
             PhotoCache(File(cacheDir, "phone-pictures"), source, hashes)
         } catch (_: FileNotFoundException) {
             null
