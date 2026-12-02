@@ -1,8 +1,8 @@
 name: Build signed Winter edition
 on:
   push:
-    branches: [release/winter-signed-update]
-    paths: ['app/**', '.github/workflows/winter-standalone.yml', '.github/standalone/**']
+    branches: [release/signal-winter]
+    paths: ['Signal/**', '.github/workflows/winter-standalone.yml', '.github/signal-signed/**']
 permissions:
   contents: write
 jobs:
@@ -22,18 +22,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag=classic-winter-v2
-          apk="$RUNNER_TEMP/PhoneCaseSimulator-Classic-1.1.apk"
+          tag=signal-winter-2.7.1
+          apk="$RUNNER_TEMP/Signal-Winter-2.7.1.apk"
           test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
-          if [[ -f .github/standalone/signature.zip ]]; then
-            gh release download "$tag" -p app-release-unsigned.apk -D "$RUNNER_TEMP"
-            python3 .github/standalone/signature.py restore "$RUNNER_TEMP/app-release-unsigned.apk" "$apk" .github/standalone/signature.zip
+          if [[ -f .github/signal-signed/signature.zip ]]; then
+            gh release download "$tag" -p android-release-unsigned.apk -D "$RUNNER_TEMP"
+            python3 .github/signal-signed/signature.py restore "$RUNNER_TEMP/android-release-unsigned.apk" "$apk" .github/signal-signed/signature.zip
             signer=$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -1)
             "$signer" verify --print-certs "$apk"
             gh release upload "$tag" "$apk" --clobber
-            gh release delete-asset "$tag" app-release-unsigned.apk --yes
+            gh release delete-asset "$tag" android-release-unsigned.apk --yes
             gh release edit "$tag" --draft=false --latest=false
           else
-            gradle -PwinterSeparate=true :app:assembleRelease
-            gh release upload "$tag" app/build/outputs/apk/release/app-release-unsigned.apk --clobber
+            (cd Signal && python3 tools/check-catalog.py && ./gradlew -PwinterSeparate=true :android:assembleRelease)
+            gh release upload "$tag" Signal/android/build/outputs/apk/release/android-release-unsigned.apk --clobber
           fi
