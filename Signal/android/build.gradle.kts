@@ -33,7 +33,7 @@ android {
         applicationId = if (winterEdition) "games.signal.collection.winter" else if (preview) "games.signal.collection.beta" else "games.signal.collection"
         resValue("string", "signal_app_name", if (winterEdition) "Сигнал · Winter" else if (preview) "Сигнал · Preview" else "Сигнал")
         minSdk = 23
-        targetSdk = 32
+        targetSdk = if (winterEdition) 34 else 32
         versionCode = 27
         versionName = "2.7.0"
     }
