@@ -73,11 +73,13 @@ public final class WinterIntegration {
         }).setNegativeButton("Готово",null).show();
     }
     private static void compose(Activity a,int engine,String draft) {
-        Intent intent = new Intent("com.localmind.chat.COMPOSE").setPackage("com.localmind.chat")
+        Intent intent = new Intent("com.localmind.chat.COMPOSE").setPackage("com.localmind.chat.winter")
             .putExtra("backend",engine==2 ? "nano" : "file").putExtra("style",style(a));
         if (draft != null && !draft.isEmpty()) intent.putExtra(Intent.EXTRA_TEXT,draft.substring(0,Math.min(8000,draft.length())));
         try { a.startActivity(intent); }
         catch (ActivityNotFoundException e) {
+            try { a.startActivity(intent.setPackage("com.localmind.chat")); return; }
+            catch (ActivityNotFoundException unavailable) { /* Try the preview builds. */ }
             // The preview has its own ID so an existing LocalMind installation and its models survive.
             try { a.startActivity(intent.setPackage("com.localmind.chat.beta")); return; }
             catch (ActivityNotFoundException noBeta) { /* Check the older preview. */ }
@@ -86,7 +88,7 @@ public final class WinterIntegration {
             new AlertDialog.Builder(a).setTitle("Нужен LocalMind 1.5 или новее")
                 .setMessage("Установите версию с поддержкой запросов из других приложений.")
                 .setNegativeButton("Закрыть",null).setPositiveButton("Открыть на GitHub",(d,w)->{
-                    try { a.startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://github.com/ermolajkinv-creator/LocalMind/releases/tag/v1.5-preview.3"))); }
+                    try { a.startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://github.com/ermolajkinv-creator/LocalMind/releases/tag/v1.6-winter.1"))); }
                     catch (ActivityNotFoundException ignored) { android.widget.Toast.makeText(a,"Браузер не найден",0).show(); }
                 }).show();
         }

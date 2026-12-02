@@ -33,7 +33,7 @@ android {
         resValue("string", "signal_app_name", if (preview) "Сигнал · Preview" else "Сигнал")
         minSdk = 23
         targetSdk = 32
-        versionCode = 26
+        versionCode = 27
         versionName = "2.7.0"
     }
 }

@@ -5,5 +5,5 @@ android {
  sourceSets.getByName("main").java.srcDir("../Signal/android/src/main/java")
  namespace = "com.phonesimulator.game"
  compileSdk = 35
- defaultConfig { applicationId = "com.phonesimulator.game"; minSdk = 26; targetSdk = 35; versionCode = 1; versionName = "1.0" }
+ defaultConfig { applicationId = "com.phonesimulator.game"; minSdk = 26; targetSdk = 35; versionCode = 2; versionName = "1.1" }
 }
