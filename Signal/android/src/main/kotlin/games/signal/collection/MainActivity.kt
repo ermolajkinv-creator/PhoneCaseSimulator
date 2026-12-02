@@ -10,7 +10,6 @@ import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebViewClient
 import java.io.File
-import java.io.FileNotFoundException
 import java.io.IOException
 import java.net.URL
 
@@ -38,7 +37,7 @@ class MainActivity : Activity() {
         }
         val offlinePhotos = try {
             OfflinePhotos(assets.open("photos.idx")) { assets.openFd("photos.pack").createInputStream() }
-        } catch (_: FileNotFoundException) {
+        } catch (_: IOException) {
             null
         }
         val photoCache = try {
@@ -46,7 +45,7 @@ class MainActivity : Activity() {
             val version = packageManager.getPackageInfo(packageName, 0).versionName
             val source = URL("https://raw.githubusercontent.com/ermolajkinv-creator/PhoneCaseSimulator/v$version/Signal/android/src/main/assets/art/")
             PhotoCache(File(cacheDir, "phone-pictures"), source, hashes)
-        } catch (_: FileNotFoundException) {
+        } catch (_: IOException) {
             null
         }
         val origin = "https://signal.invalid/"
@@ -64,12 +63,12 @@ class MainActivity : Activity() {
                     val stream = try {
                         if (id != null && offlinePhotos != null) offlinePhotos.open(id)
                         else assets.open(path.removePrefix("/"))
-                    } catch (_: FileNotFoundException) {
-                        if (id == null || photoCache == null) return null
+                    } catch (_: IOException) {
                         try {
+                            if (id == null || photoCache == null) throw IOException("Picture unavailable")
                             photoCache.open(id)
                         } catch (_: IOException) {
-                            val message = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160"><g fill="#544e45" text-anchor="middle" font-family="sans-serif"><text x="100" y="72" font-size="16">Фото недоступно</text><text x="100" y="96" font-size="11">Проверь интернет и открой</text><text x="100" y="112" font-size="11">карточку ещё раз</text></g></svg>"""
+                            val message = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160"><g fill="#544e45" text-anchor="middle" font-family="sans-serif"><text x="100" y="72" font-size="16">Фото недоступно</text><text x="100" y="96" font-size="11">Открой карточку</text><text x="100" y="112" font-size="11">ещё раз</text></g></svg>"""
                             return WebResourceResponse("image/svg+xml", "UTF-8", 200, "OK",
                                 mapOf("Cache-Control" to "no-store"), message.byteInputStream())
                         }
