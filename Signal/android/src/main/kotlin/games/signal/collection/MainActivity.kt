@@ -1,5 +1,6 @@
 package games.signal.collection
 
+import gmd.wintersnow.integration.WinterIntegration
 import android.app.Activity
 import android.graphics.Color
 import android.os.Bundle
@@ -43,15 +44,38 @@ class MainActivity : Activity() {
         }
         val photoCache = try {
             val hashes = assets.open("photo-hashes.bin").use { it.readBytes() }
-            val version = packageManager.getPackageInfo(packageName, 0).versionName
-            val source = URL("https://raw.githubusercontent.com/ermolajkinv-creator/PhoneCaseSimulator/v$version/Signal/android/src/main/assets/art/")
+            val source = URL("https://raw.githubusercontent.com/ermolajkinv-creator/PhoneCaseSimulator/v2.6.0/Signal/android/src/main/assets/art/")
             PhotoCache(File(cacheDir, "phone-pictures"), source, hashes)
         } catch (_: FileNotFoundException) {
             null
         }
         val origin = "https://signal.invalid/"
         val photoPath = Regex("""/art/(?:phone\d+\.webp|case\d+\.png|memory-wave\.png)""")
+        fun applyStyle() {
+            val theme = WinterIntegration.style(this)
+            val dark = WinterIntegration.dark(this)
+            val bar = if (dark) android.graphics.Color.rgb(18,25,32) else paper
+            window.statusBarColor = bar
+            window.navigationBarColor = bar
+            window.decorView.systemUiVisibility = if (dark) 0 else View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR or
+                (if (Build.VERSION.SDK_INT >= 26) View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR else 0)
+            game.setBackgroundColor(bar)
+            val color = WinterIntegration.accent(this,dark,0xff276955.toInt())
+            val hex = String.format(java.util.Locale.ROOT, "#%06X", color and 0xffffff)
+            game.evaluateJavascript("document.documentElement.dataset.appearance='" + (if (dark) "dark" else "light") + "';document.documentElement.dataset.style=" + org.json.JSONObject.quote(theme) +
+                ";document.documentElement.style.setProperty('--winter-accent',"+org.json.JSONObject.quote(hex)+")",null)
+        }
         game.webViewClient = object : WebViewClient() {
+            override fun onPageFinished(view: WebView, url: String) {
+                if (url == origin) applyStyle()
+            }
+            override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
+                if (request.isForMainFrame && request.hasGesture() && view.url == origin &&
+                    request.url.toString() == origin + "preferences") {
+                    WinterIntegration.menu(this@MainActivity, "", ::applyStyle)
+                }
+                return true
+            }
             override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
                 if (request.url.toString() == origin) {
                     return WebResourceResponse("text/html", "UTF-8", assets.open("index.html"))

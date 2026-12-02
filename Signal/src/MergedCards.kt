@@ -2,6 +2,10 @@ package signal
 
 // Published album numbers are permanent. Retired numbers resolve to the surviving card.
 private val mergedAlbumNumbers = mapOf(
+    22019 to 9171, // POCO F1 / Xiaomi Pocophone F1
+    20460 to 11726, // Samsung W2017 / SM-W2017
+    20459 to 13170, // Samsung W2016 / SM-W2016
+    17482 to 17481, // Acer Liquid mt / Liquid Metal
     109 to 199, // Samsung Galaxy Z Flip6 Olympic Edition
     5464 to 188, // Motorola Razr+ 2024
     6459 to 4858, // Sharp Aquos sense5G

@@ -1,0 +1,25 @@
+name: Publish standalone Signal preview
+on:
+  push:
+    tags: ['signal-2.7-preview.*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Audit, build and publish the offline edition
+        working-directory: Signal
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/check-catalog.py
+          ./gradlew :android:assembleDebug -PsignalPreview=true
+          mv android/build/outputs/apk/debug/android-debug.apk "$RUNNER_TEMP/Signal-2.7-preview.apk"
+          gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/Signal-2.7-preview.apk" --verify-tag --prerelease --latest=false --title 'Сигнал 2.7 · Каталог телефонов' --notes '67 130 активных карточек. Добавлены 1 113 моделей с источниками. Тестовая версия устанавливается рядом со стабильной игрой и ведёт отдельную коллекцию.'

@@ -4,6 +4,8 @@ plugins {
 }
 
 android {
+    compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = "17" }
     namespace = "games.signal.collection"
     compileSdk = 35
     if (providers.gradleProperty("lightArt").orNull == "true") {
@@ -26,10 +28,12 @@ android {
     }
     androidResources.noCompress += "pack"
     defaultConfig {
-        applicationId = "games.signal.collection"
+        val preview = providers.gradleProperty("signalPreview").orNull == "true"
+        applicationId = if (preview) "games.signal.collection.beta" else "games.signal.collection"
+        resValue("string", "signal_app_name", if (preview) "Сигнал · Preview" else "Сигнал")
         minSdk = 23
         targetSdk = 32
-        versionCode = 24
-        versionName = "2.6.0"
+        versionCode = 26
+        versionName = "2.7.0"
     }
 }

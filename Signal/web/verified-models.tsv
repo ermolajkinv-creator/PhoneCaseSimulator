@@ -1,0 +1,1114 @@
+album_id	model	source	cross_reference	device_code
+66151	4good A103	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L6833	Google Play	Light A103
+66152	7mobile DRENA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4217	Google Play	DRENA
+66153	7mobile KAMBA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L9649	Google Play	KAMBA
+66154	7mobile Kamba 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L9631	Google Play	Kamba_2
+66155	7mobile SWEGUE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4199	Google Play	SWEGUE
+66156	Accent Camelon C6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4481	Google Play	CAMELEON_C6
+66157	Accent Camelon C6 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4499	Google Play	CAMELEON_C6_PLUS
+66158	ADVANNASAPro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L9669	Google Play	ADVANNASAPro
+66159	AG Mobile Chacer	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L2647	Google Play	Chacer
+66160	AG Mobile HASHTAG	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L2611	Google Play	Hashtag
+66161	AG Mobile Shine	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L2629	Google Play	Shine
+66162	Airpha Halo3 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L8825	Google Play	Halo3_Pro
+66163	Airpha Halo4 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L10932	Google Play	Halo4 Pro
+66164	Aiwa AW790	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L3654	Google Play	AW790
+66165	Aiwa AWM501	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L3995	Google Play	AWM501
+66166	Aiwa AWM509	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4013	Google Play	AWM509
+66167	Aiwa AWM539	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L8883	Google Play	AWM539
+66168	Aiwa AWM561	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4031	Google Play	AWM561
+66169	Aiwa AWM999	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L1453	Google Play	AWM999
+66170	Aiwa Z9 PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L1525	Google Play	Z9 PLUS
+66171	ajib i10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L3447	Google Play	ajib i10
+66172	ajib l1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L2313	Google Play	ajib l1
+66173	ajib X1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L2295	Google Play	ajib X1
+66174	Alcatel A1X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-1.yml#L3034	TAC	01528300
+66175	Alcatel Revvl	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-1.yml#L8432	TAC	01497600
+66176	Aligator S6100	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L7311	Google Play	Aligator_S6100
+66177	ALIGATOR S6500	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L3673	Google Play	ALIGATOR S6500
+66178	AllCall HERO 20	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L6664	Google Play	HERO 20
+66179	AllCall HERO 20 PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L6232	Google Play	HERO_20_PRO
+66180	AllView X7 Soul Style	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8402	Google Play	X7_Soul_Style
+66181	AllView X8 PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L953	Google Play	X8_Soul_Pro
+66182	AllView X8 Soul Style	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L755	Google Play	X8_Soul_Style
+66183	Altice S31	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L2051	Google Play	Altice_S31
+66184	Altice S32	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L1385	Google Play	S32
+66185	Altice S32 NFC	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3899	Google Play	S32_NFC
+66186	Altice S32 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L1403	Google Play	S32_Plus
+66187	Altice S42	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L1421	Google Play	S42
+66188	ALTICE S43	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L2069	Google Play	ALTICE_S43
+66189	Altice SX41	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L6764	Google Play	SX41
+66190	ANS L51	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L10068	Google Play	L51
+66191	ANS UL40	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L7282	Google Play	UL40
+66192	Artel GAP YOQ	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L3167	Google Play	GAP YOQ
+66193	Artel T10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L4509	Google Play	Artel T10
+66194	Artel U2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L4229	Google Play	U2
+66195	Artel U3 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L3547	Google Play	U3_4G
+66196	Artel U4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L2913	Google Play	U4
+66197	Artizlee S9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4445	Google Play	Artizlee_S9
+66198	Astech IRIS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1863	Google Play	Astech IRIS
+66199	Astech S8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1819	Google Play	Astech S8
+66200	Astech S9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1841	Google Play	Astech S9
+66201	Asus Fonepad	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/phablet.yml#L367	TAC	35538305
+66202	Asus Fonepad 7	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/phablet.yml#L385	TAC	35933706
+66203	Asus Fonepad 8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/phablet.yml#L439	TAC	35599806
+66204	Asus Fonepad Note 6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/phablet.yml#L457	TAC	35770005
+66205	Athesi AP5701	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9410	Google Play	AP5701
+66206	Athesi AP6301	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L8769	Google Play	AP6301
+66207	Athesi professional AP5705S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L9007	Google Play	AP5705S
+66208	Attila Magic 1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L9239	Google Play	Magic_1
+66209	Avvio CHIVAS 55	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4787	Google Play	CHIVAS_55
+66210	Avvio Copa 18	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2993	Google Play	Colombia_2018
+66211	Avvio Mint M353	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4181	Google Play	Mint_M353
+66212	Axioo AX4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L6385	Google Play	Axioo_AX4
+66213	AXXA S45 PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3219	Google Play	AXXA_S45_PLUS
+66214	AXXA S71	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3237	Google Play	AXXA S71
+66215	AYYA Ayat101	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L4873	Google Play	Ayat101
+66216	BDQ SMART B19	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L5771	Google Play	SMART_B19
+66217	beafon Class C250	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L7103	Google Play	Class_C250
+66218	BenQ CF61	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/feature_phone.yml#L32	TAC	35377201
+66219	Bitel B9401	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L7306	Google Play	B9401
+66220	Bitel B9502	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L7342	Google Play	B9502
+66221	Bitel B9505	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L7396	Google Play	B9505
+66222	BKAV B2017	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L3887	Google Play	Bphone B2017
+66223	Black Bear B6 Master	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L1403	Google Play	B6 Master
+66224	Black Bear B6 Note X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L1421	Google Play	B6 Note X
+66225	Blackfox BMM431B	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L2587	Google Play	BMM431B
+66226	Blackfox BMM431S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L9223	Google Play	BMM431S
+66227	Blackfox BMM531S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L9241	Google Play	BMM531S
+66228	Blackfox BMM532D	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L9097	Google Play	BMM532D
+66229	Blackfox BMM 533D	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L5056	Google Play	BMM_533D
+66230	Blackview BV500	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L2609	TAC	35476809
+66231	Blackview SOLID 4 G2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L6836	Google Play	SOLID 4 G2
+66232	Blaupunkt SF04 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L719	Google Play	SF04 4G
+66233	Blaupunkt TX60	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L1077	Google Play	Blaupunkt_TX60
+66234	BLECK BE dg	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L8649	Google Play	BE_dg
+66235	BLECK BE et	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L8631	Google Play	BE_et
+66236	BLECK BE fr	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L8613	Google Play	BE_fr
+66237	BLECK BE se	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L8577	Google Play	BE_se
+66238	BLECK O2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L8595	Google Play	BE_o2
+66239	Blu Advance A6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L1874	Google Play	Advance A6
+66240	Blu BOLD M7	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L11360	Google Play	BOLD M7
+66241	Blu D500	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L8711	Google Play	D500
+66242	Blu D510	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L8693	Google Play	D510
+66243	Blu D600	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L8675	Google Play	D600
+66244	Blu D701	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L8757	Google Play	D701
+66245	Bluesky BSS45	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L4711	Google Play	BSS45
+66246	Bluesky BSS50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L4693	Google Play	BSS50
+66247	Blu K0010	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1973	Google Play	BOLD K5
+66248	Blu K0150	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1929	Google Play	BOLD K30
+66249	Blu K0170	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1907	Google Play	BOLD K20
+66250	Blu M6 2021	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L10732	Google Play	M6 2021
+66251	Blu R2 3G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L6889	Google Play	R2 3G
+66252	Blu S950P	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L7959	Google Play	Studio X9 HD
+66253	Blu STUIDIO C 8+8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L4301	Google Play	BLU STUDIO C 8+8
+66254	BMobile AX1010	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L5434	Google Play	AX1010
+66255	BMobile AX1055	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L5614	Google Play	AX1055
+66256	BMobile AX1060	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L5632	Google Play	AX1060
+66257	BMobile AX1085	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L5848	Google Play	AX1085
+66258	BMobile AX686A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L4765	Google Play	AX686A
+66259	BMobile AX810	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L6424	Google Play	Bmobile_AX810
+66260	BMobile BL62	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L9620	Google Play	BL62
+66261	BMobile FUN 4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4001	Google Play	FUN 4 2018
+66262	Boost Pulse Sky	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L6817	Google Play	Pulse Sky
+66263	Brondi 850 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3075	Google Play	850_4G
+66264	Bush SPIRA B3 5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L7135	Google Play	BUSH SPIRA B3 5
+66265	CALME 4G Mega Power	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L3825	TAC	35713370
+66266	Camfone Hero 12	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L6953	Google Play	Hero 12
+66267	Camfone Hero 13	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L6989	Google Play	Hero_13
+66268	Camfone Hero H5+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L6881	Google Play	Hero_H5+
+66269	Camfone Hero H7 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L7043	Google Play	Hero_H7_Plus
+66270	Camfone Honey Y2s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L7079	Google Play	Honey Y2s
+66271	Casper VIA A40	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L9026	Google Play	VIA A40
+66272	Casper VIA M35	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L159	Google Play	VIA M35
+66273	Casper VIA M45	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L9409	Google Play	VIA M45
+66274	Casper VIA S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L6634	Google Play	VIA_S
+66275	Casper VIA X40	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L9044	Google Play	VIA_X40
+66276	Casper VIA X45	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L4167	Google Play	VIA X45
+66277	CCIT Xedition	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L4433	Google Play	Xedition
+66278	CellAllure Earn	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5999	Google Play	Earn
+66279	Cell C FAME	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5675	Google Play	Cell_C_Fame
+66280	Cell C Fantasy	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L8147	Google Play	Fantasy
+66281	Cell C Summit	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L751	Google Play	Summit
+66282	Cell C Summit Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5657	Google Play	Cell_C_Summit_Plus
+66283	Cellution COSMAS TF	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L3653	Google Play	COSMAS_TF
+66284	Cellution PADUA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9258	Google Play	PADUA
+66285	CG Mobile Blaze G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L9719	Google Play	Blaze G
+66286	CG Mobile Blaze N	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L9737	Google Play	Blaze N
+66287	CG Mobile OMEGA 3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L3857	Google Play	OMEGA 3
+66288	CG Mobile OMEGA 8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L3839	Google Play	Omega 8
+66289	Cherry Mobile Cherry S8 Deluxe	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L8557	Google Play	Flare_S8_Deluxe
+66290	Cherry Mobile Desire R6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L4567	Google Play	Desire R6
+66291	Cherry Mobile Desire R6 Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3579	Google Play	Desire_R6_Lite
+66292	Cherry Mobile Desire R6 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L4585	Google Play	Desire R6 plus
+66293	Cherry Mobile Flare HD 3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L6633	Google Play	Flare HD 3
+66294	Cherry Mobile Flare HD 5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L5291	Google Play	Flare_HD_5
+66295	Cherry Mobile Flare HD Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L6345	Google Play	Flare_HD_MAX
+66296	Cherry Mobile Flare J2S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L8731	Google Play	Flare J2S
+66297	Cherry Mobile Flare J3 mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5305	Google Play	Flare J3 mini
+66298	Cherry Mobile Flare J3 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L8677	Google Play	FlareJ3Plus
+66299	Cherry Mobile Flare J7	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L1601	Google Play	Flare J7
+66300	Cherry Mobile Flare S5 Lite DTV	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L4753	Google Play	FlareS5LiteDTV
+66301	Cherry Mobile Flare S5 Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L1529	Google Play	FLARE S5 MAX
+66302	Cherry Mobile Flare Y5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9717	Google Play	Flare Y5
+66303	Cherry Mobile Omage Icon Lite 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5595	Google Play	Omega Icon Lite 2
+66304	Cherry Mobile Omega HD3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L1169	Google Play	Omega HD 3
+66305	Cherry Mobile Omega Lite 3C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L6863	Google Play	Omega_Lite_3C
+66306	Cherry Mobile Omega Lite 3s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5577	Google Play	Omega Lite 3s
+66307	Cipherlab RK25	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L3685	Google Play	RK25
+66308	Cipherlab RK25WO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5503	Google Play	RK25WO
+66309	Cipherlab RK95	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3917	Google Play	RK95
+66310	Cipherlab RS51 HS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L4725	Google Play	RS51_HS
+66311	Clarmin B5Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L8999	Google Play	B5Pro
+66312	Clarmin B8Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L8963	Google Play	B8Lite
+66313	Clarmin B8plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L8981	Google Play	B8plus
+66314	CLARMIN C1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4823	Google Play	CLARMIN C1
+66315	Clementoni Clemphone 7.0	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5459	Google Play	ClemPhone_7
+66316	CloudFone Go SP 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L1169	Google Play	Go SP 2
+66317	CloudFone Next Infinity	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L611	Google Play	Next Infinity
+66318	CloudFone Next Infinity Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L1187	Google Play	Next Infinity Plus
+66319	CloudFone Next Infinity Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L629	Google Play	Next Infinity Pro
+66320	CloudFone Thrill Boost 3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L6021	Google Play	Thrill Boost 3
+66321	CloudFone Thrill Snap	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L6039	Google Play	Thrill Snap
+66322	Cloud Mobile Stratus C8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L6646	Google Play	Stratus C8
+66323	Clout Hind 5.1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L3521	Google Play	Hind 5.1
+66324	Clout X428 Astute	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L3627	Google Play	X428 Astute
+66325	CMF Phone 1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L6652	TAC	35438237
+66326	Cobalt SM5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L2789	Google Play	Cobalt_SM_5
+66327	Cobalt SM55	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L2807	Google Play	Cobalt_SM_55
+66328	Cobalt SM6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L2825	Google Play	Cobalt_SM_6
+66329	Concord M20 TERMINAL	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L4548	Google Play	Concord_M20
+66330	Condor C2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L4185	TAC	35792482
+66331	Condor Infinity i5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L9032	Google Play	Infinity_i5
+66332	Condor NOVA60	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L6346	Google Play	NOVA60
+66333	Condor SP530	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L4455	Google Play	Griffe T2
+66334	Condor SP638	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L107	Google Play	Plume L3 Smart
+66335	Condor SP659	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L8086	Google Play	NOVA60 i
+66336	Condor SP661	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L773	Google Play	GT60
+66337	Condor SP662	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L8709	Google Play	NOVA 70SE
+66338	Coolpad 7295A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L7045	Google Play	Coolpad 7295+
+66339	Coolpad CP3503L	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L12260	Google Play	CP3503L
+66340	Coolpad CP3504L	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L12278	Google Play	CP3504L
+66341	Coolpad CP8295M	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L7185	Google Play	Coolpad8295M
+66342	Coolpad Flo	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L7365	Google Play	Coolpad Flo
+66343	CORN Coco10 Ultra 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L5426	Google Play	Coco10_Ultra_4G
+66344	CORN Play25 Pro 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L3357	Google Play	Play25_Pro_4G
+66345	CORN Star7 3G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3647	Google Play	Star7 3G
+66346	CORN Tronik 12S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L2081	Google Play	Tronik_12S
+66347	Covia CP-J55a	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4271	Google Play	CP-J55a
+66348	Covia CP-J55aW	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4289	Google Play	CP-J55aW
+66349	Danew Konnect 557	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L2105	Google Play	Konnect_557
+66350	Danew Konnect 608	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L8827	Google Play	Konnect_608
+66351	Daria zahedan	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L7858	Google Play	DM-B50104
+66352	Datalogic MEMOR 1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L4833	Google Play	Memor 1
+66353	Datsun D5001	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L7635	Google Play	Datsun_D5001
+66354	DEXP EL450	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L8075	Google Play	Ixion EL450
+66355	DEXP ERA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L8919	Google Play	G155
+66356	DEXP ES550	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L1019	Google Play	Ixion ES550
+66357	DEXP ES850	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L1001	Google Play	Ixion ES850
+66358	DEXP lxion MS255	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L7951	Google Play	Ixion MS255
+66359	DEXP M340	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L641	Google Play	Ixion M340
+66360	DEXP M545	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4063	Google Play	Ixion M545
+66361	DEXP M750	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4045	Google Play	Ixion M750
+66362	DEXP ML245	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4009	Google Play	Ixion ML245
+66363	Digi C1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L8191	Google Play	Digi C1
+66364	Digicel DL501	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L233	Google Play	DL501
+66365	Digicom DTOK	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10418	Google Play	Digicom DTOK
+66366	Digidragon DS6018	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9681	Google Play	DS6018
+66367	Digidragon DS6261	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9699	Google Play	DS6261
+66368	Digi R1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L8227	Google Play	Digi R1
+66369	Digi R2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L10061	Google Play	Digi R2
+66370	DIJITSU DCT 90	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L7912	Google Play	DCT 90
+66371	Dish Celero3 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L1277	Google Play	Celero3 5G
+66372	Dish Celero3 5G+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L9349	Google Play	Celero3 5G+
+66373	Dish Celero 5G 2.0	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L11648	Google Play	Celero5G
+66374	Dixon ACK1010	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L7831	Google Play	ACK1010
+66375	Dixon DFM48	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L5501	Google Play	DFM48
+66376	Dixon KT5512	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L5573	Google Play	KT5512
+66377	Doogee X95i	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L4743	Google Play	X95i
+66378	Doppio Allure M2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L11112	Google Play	Doppio DP355
+66379	Doro 825A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L8641	Google Play	Doro Liberto 825
+66380	DSIC RD86QE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3881	Google Play	RD86QE
+66381	Dtac Phone S3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L4049	Google Play	dtacPhoneS3
+66382	Dtac Phone X3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L4013	Google Play	dtacPhoneX3
+66383	Echo Mobiles FEELING	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L3131	Google Play	FEELING
+66384	Echo Mobiles LOOK	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L9601	Google Play	LOOK
+66385	Echo Mobiles MODELABS MOBILES	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L1055	Google Play	HORIZON_M
+66386	Echo Mobiles Moon	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L9277	Google Play	MOON
+66387	Echo Mobiles Stellar 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L8307	Google Play	Stellar 4G
+66388	EKO OMEGA LTE Q60	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9183	Google Play	EKO OMEGA LTE Q60
+66389	EKO OMEGA Q55	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9147	Google Play	EKO OMEGA Q55
+66390	EKO Star 4.0 G40	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3719	Google Play	Star 4.0 G40
+66391	EKO Star 5.0 G50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3701	Google Play	Star 5.0 G50
+66392	EKO Star 6.0 G65	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3665	Google Play	Star 6.0 G65
+66393	EKO Star LTE G60	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9165	Google Play	EKO Star LTE G60
+66394	Eks Mobility S5LS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L2545	Google Play	S5LS
+66395	Eks Mobility S5US	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L5953	Google Play	S5US
+66396	Eks Mobility X4U+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L2563	Google Play	X4UPlus
+66397	Elevate LUNA G58	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5809	Google Play	LUNA G58
+66398	Elevate LUNA G60X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5791	Google Play	LUNA G60X
+66399	Elevate LUNA G62	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5773	Google Play	LUNA G62
+66400	Elevate LUNA V55A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5755	Google Play	LUNA V55A
+66401	Elevate LUNA V57	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5737	Google Play	LUNA V57
+66402	Elong Mobile 6CS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L4873	Google Play	6CS
+66403	Emporia E5mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L1629	Google Play	E5mini
+66404	Emporia S3mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L2929	Google Play	S3mini
+66405	Energizer H550S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L9253	Google Play	HARDCASEH550S
+66406	ENIE E4Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L9241	Google Play	E4Pro
+66407	ENIE VT8216	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L5055	Google Play	VT8216
+66408	EPIKONE RS550	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L4743	Google Play	RS550
+66409	Equator Axis	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3147	Google Play	Axis
+66410	ERGO A556	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L1397	Google Play	ERGO_A556
+66411	Ergo F501 Magic	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L1541	Google Play	F501_Magic
+66412	Etuline ETL-S4521	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L881	Google Play	ETL-S4521
+66413	Etuline ETL-S5042	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L899	Google Play	ETL-S5042
+66414	EudoraE65Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L1439	Google Play	E65 Pro
+66415	Evercoss M50 STAR	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L1847	Google Play	M50 STAR
+66416	Evercoss M55B	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8535	Google Play	M55B
+66417	Evercoss M55C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8517	Google Play	M55C
+66418	Evercoss U50A PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L1865	Google Play	U50A_PLUS
+66419	Evertek M10 Nano	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5827	Google Play	M10 Nano
+66420	Evertek V5 Nano	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L11954	Google Play	V5_Nano
+66421	Evolveo GM6 DS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L6651	Google Play	EVOLVEO StrongPhone G5
+66422	Evoo EVM4G3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L13140	Google Play	EVM4G3
+66423	Evoo EVM4G6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L4617	Google Play	EVM4G6
+66424	Evoo EVMFV2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L9613	Google Play	EVMFV2
+66425	Extrem Rock X11	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L719	Google Play	ROCK_X11
+66426	F150 Air1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L125	Google Play	Air1
+66427	F150 Air1 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L6565	Google Play	Air1 Pro
+66428	F150 B1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L3633	Google Play	B1
+66429	F150 B1 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L71	Google Play	B1 Pro
+66430	F2 Mobile F2 F80s plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L3839	Google Play	F80s_plus
+66431	F2 Mobile F2 LT5216	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L3821	Google Play	LT5216
+66432	F2 Mobile LT16	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L9565	Google Play	LT16
+66433	F2 Mobile LT18	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L9547	Google Play	LT18
+66434	FarEasTone Smart 509	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2615	Google Play	Smart509
+66435	FarEasTone Smart601	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2579	Google Play	Smart601
+66436	Figgers DragonX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L2123	Google Play	Figgers DragonX
+66437	Figi Nopal	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L6224	Google Play	Nopal
+66438	Figo Ultra J8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L5735	Google Play	UltraJ8
+66439	FIREFLY MOBILE AURII AMUSE 3G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4049	Google Play	AURII_AMUSE_3G
+66440	FIREFLY MOBILE Inspire 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8852	Google Play	INSPIRE_4G
+66441	FIREFLY MOBILE INTENSE XT	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L4159	Google Play	INTENSE_XT
+66442	Fly Compact 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L4872	Google Play	Life Compact 4G
+66443	Fly Life Vista	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L5718	Google Play	Vista
+66444	Fly Phoenix 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L2477	Google Play	Phoenix 2
+66445	Four Mobile S186 Sky 3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4909	Google Play	S186_Sky_3
+66446	Four Mobile S62 Eco 3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4801	Google Play	S62_Eco_3
+66447	Freetel FUN PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9381	Google Play	FUN PLUS
+66448	Freetel SAKURA FTE1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4765	Google Play	SAKURA_FTE1
+66449	Fujitsu F-04F	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L4191	Google Play	F-04F
+66450	Future Mobile Technology FXT810R	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L1399	Google Play	FXT810R
+66451	Galactic Astro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L7353	Google Play	Galactic_Astro
+66452	Garmin Nuvifone	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L8090	Google Play	Garmin-Asus A50
+66453	General Mobile 5 d	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L3865	Google Play	GM 5 d
+66454	GFive PRESIDENT GOLD 9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L5751	Google Play	PRESIDENT_GOLD_9
+66455	GHIA L1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L9045	Google Play	GHIA_L1
+66456	Ghia ZEUS 3G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L7372	Google Play	GHIA_ZEUS_3G
+66457	Gigabyte Boston 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L2407	Google Play	Boston 4G
+66458	Gini w7	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L7223	Google Play	Gini w7
+66459	Gionee E8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L7840	Google Play	GN9008
+66460	Gionee GN9006	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L7822	Google Play	GN9006
+66461	Gionee India	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10148	Google Play	GIONEE F205 Pro
+66462	Gionee M2mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8661	Google Play	M2mini
+66463	Gionee S10BL	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L3471	Google Play	GIONEE S10BL
+66464	Gionee S10L	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L3435	Google Play	GIONEE S10L
+66465	Gol Mobile F10 PRIME	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L9178	Google Play	F10_PRIME
+66466	Gol Mobile F3Prime	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L9943	Google Play	F3Prime
+66467	Gol Mobile F9 PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L8747	Google Play	F9_PLUS
+66468	Go Mobile GO1006	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10166	Google Play	GO1006
+66469	Go Mobile GO1452	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10184	Google Play	GO1452
+66470	Go Mobile GO404	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L107	Google Play	GO404
+66471	Go Mobile GO Onyx mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4477	Google Play	GO Onyx mini
+66472	Go Mobile GO SMART	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L125	Google Play	GO506
+66473	Google Galaxy Nexus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L8216	TAC	35957804
+66474	GPLUS A2 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L845	Google Play	GPLUS_A2_Plus
+66475	Gplus F53	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L791	Google Play	GPLUS F53
+66476	Gplus FW6950	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L827	Google Play	GPLUS_FW6950
+66477	Gplus P10+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L1079	Google Play	Gplus P10+
+66478	Gplus S10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L8215	Google Play	Gplus S10
+66479	Gplus S9701	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L809	Google Play	GPLUS_S9701
+66480	Gplus X10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L8881	Google Play	Gplus X10
+66481	Gplus X10+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L8396	Google Play	Gplus X10+
+66482	Gplus Z10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L8917	Google Play	Gplus Z10
+66483	Gtel Infinity 8s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L12708	Google Play	Gtel Infinity 8s
+66484	Gtel Infinity 9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L12816	Google Play	Gtel Infinity 9
+66485	Gtel Vivo3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L863	Google Play	Gtel_Vivo3
+66486	Gtel X5mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L935	Google Play	Gtel_X5mini
+66487	Gtel X5plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L899	Google Play	Gtel X5plus
+66488	Gtel X5s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L917	Google Play	Gtel_X5s
+66489	Gtel X6mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L953	Google Play	Gtel X6mini
+66490	Gtel X6plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L881	Google Play	Gtel X6plus
+66491	Gtel X6s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L971	Google Play	Gtel X6s
+66492	G-TiDE EXTREME X9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L9925	Google Play	EXTREME X9
+66493	G-TOUCH Stella XS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L6385	Google Play	Stella XS
+66494	Hafury MEET	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L4818	Google Play	MEET
+66495	Haier A42P	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L6145	Google Play	Haier A42P
+66496	Haier AL40	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L8475	Google Play	Haier_AL40
+66497	Haier G700	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L1475	Google Play	G700
+66498	Haier P2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L1385	Google Play	P2
+66499	Haier S5 Silk	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L3349	Google Play	S5 Silk
+66500	Haier T54P	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L5857	Google Play	Haier T54P
+66501	Haier W860	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L1815	Google Play	W860
+66502	Hammer Blade 3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L7139	Google Play	Hammer_Blade_3
+66503	Hammer Energy 2 2022	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9951	Google Play	Hammer_Energy_2_2022
+66504	HighScreen K2050 C1 Fest Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L2427	Google Play	Fest-Pro
+66505	HighScreen PowerFiveMaxLite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L1115	Google Play	PowerFiveMaxLite
+66506	Hiking Fun5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L701	Google Play	Fun5
+66507	Hisense A2T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L9217	Google Play	Hisense A2T
+66508	Hisense E9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2085	Google Play	Hisense E9
+66509	Hisense E MAX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L7913	Google Play	Hisense E MAX
+66510	Hisense F32	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L8587	Google Play	Hisense F32
+66511	Hisense F35	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L9325	Google Play	Hisense F35
+66512	Hisense H30	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L7895	Google Play	Hisense H30
+66513	Hisense HLTE212T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2319	Google Play	HLTE212T
+66514	Hisense HLTE300E 02	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L9235	Google Play	Hisense Infinity H11
+66515	Hisense HLTE300T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2337	Google Play	HLTE300T
+66516	Hisense HS-E968	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2373	Google Play	HS-E968
+66517	Hisense HS- G610	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2407	Google Play	HS-G610
+66518	Hisense HS-I630T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2443	Google Play	HS-I630T
+66519	Hisense HS-T959S1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2533	Google Play	HS-T959S1
+66520	Hisense HS-U929	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2659	Google Play	HS-U929
+66521	Hisense HS-U939	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2677	Google Play	HS-U939
+66522	Hisense HS-U966	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2727	Google Play	HS-U966
+66523	Hisense HS-U970	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2745	Google Play	HS-U970
+66524	Hisense Mexico	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L1583	Google Play	Hisense Infinity H40 Rock
+66525	Hisense V50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L8997	Google Play	Hisense V50
+66526	Hisense X1E1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L2779	Google Play	HS-X1
+66527	Hoffmann X-Go	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L2407	Google Play	X-Go
+66528	Hoffmann X Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8175	Google Play	X-Max
+66529	Hoffmann X Prime	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L737	Google Play	HOFFMANN X-Prime
+66530	Hoffmann X-Ultra	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L2443	Google Play	X_Ultra
+66531	Honeywell CT45XP	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L9651	Google Play	CT45P
+66532	Hoozo YK P30	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L2267	Google Play	YK_P30
+66533	Hot Pepper Verde	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L4021	TAC	35240894
+66534	Hotwav Magic 11	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4055	Google Play	Magic 11
+66535	Hotwav Magic 5 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4019	Google Play	Magic 5 Plus
+66536	Hotwav Magic 8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4091	Google Play	Magic 8
+66537	Hotwav Magic 9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4073	Google Play	Magic 9
+66538	Hotwav Magic Q8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L3785	Google Play	Magic Q8
+66539	HTC ADR6325	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L3831	Google Play	ADR6325
+66540	HTC G1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L4997	Google Play	HTC Dream
+66541	HTC G2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L7385	Google Play	HTC Vision
+66542	HTC M9e	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L2357	Google Play	HTC One M9_Prime Camera Edition
+66543	HTC myTouch 3G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L5787	Google Play	HTC Magic
+66544	HTC myTouch 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L5337	Google Play	HTC Glacier
+66545	HUAVI Eastaeon - Mediatek	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9668	Google Play	KHATAR H-10 mini
+66546	HUAVI KHATAR H-20 PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L12296	Google Play	KHATAR H-20 PRO
+66547	Huawei G510	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L8948	Google Play	HUAWEI G510-0010
+66548	Huawei G535-L11	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L1961	Google Play	Ultym5
+66549	Huawei G610	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-6.yml#L69	Google Play	G610-U00
+66550	Huawei G610C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-6.yml#L33	Google Play	HUAWEI G610-C00
+66551	Huawei P6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L6115	Google Play	HUAWEI Ascend P6
+66552	Huawei Y300	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-6.yml#L8478	Google Play	HUAWEI Y300-0100
+66553	Huawei Y300C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-6.yml#L8496	TAC	86904601
+66554	Hurricane Beam	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L6653	Google Play	Beam
+66555	Hurricane Bolt	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L1133	Google Play	Hurricane_Bolt
+66556	Hurricane Cobra	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L4025	Google Play	Cobra
+66557	Hurricane Epic	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9255	Google Play	Epic
+66558	Hurricane Flint	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L665	Google Play	Flint
+66559	Hurricane Slam	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L8467	Google Play	Slam
+66560	Hurricane Volt Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L9618	Google Play	VortexPlus
+66561	Huskee VULKANO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L6803	Google Play	VULKANO
+66562	Hyatta Model 5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L4999	Google Play	Model 5
+66563	Hyundai E456GO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L1169	Google Play	E465GO
+66564	Hyundai E601F	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L1115	Google Play	E601F
+66565	Hyundai Eternity G25	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L3263	Google Play	Eternity_G25
+66566	Hyundai Eternity G50W	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L7070	Google Play	Hyundai_Eternity_G50W
+66567	Hyundai Ultra Vision	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L3459	Google Play	Ultra Vision
+66568	Hyundai Ultra Vision Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L5081	Google Play	Ultra_Vision_Plus
+66569	iHunt Alien X ApeX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L665	Google Play	Alien_X_ApeX
+66570	iHunt Alien X Apex 2020	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L8575	Google Play	Alien_X_Apex_2020
+66571	iHunt Alien X Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L611	Google Play	Alien X Lite
+66572	iHunt AlienXLite2020	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L2803	Google Play	AlienXLite2020
+66573	iHunt Fit Runner	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L7131	Google Play	iHunt Fit Runner
+66574	iHunt Like 11 Panda Pro 2022	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L5123	Google Play	Like 11 Panda Pro 2022
+66575	iHunt Like 4U	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L2875	Google Play	Like_4U
+66576	iHunt Like 7	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L4753	Google Play	Like_7
+66577	iHunt Like 8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L5301	Google Play	Like_8
+66578	iHunt Like Hi5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L4861	Google Play	Like Hi5
+66579	iHunt S100ApeX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4963	Google Play	S100ApeX
+66580	iHunt S23 ULTRA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L809	Google Play	iHunt S23 ULTRA
+66581	iHunt S60 Discovery 2019	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L2929	Google Play	S60_Discovery_2019
+66582	iHunt S60 Discovery Pro 2021	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L12530	Google Play	iHunt S60 Discovery Pro 2022
+66583	iHunt S90 Apex	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4783	Google Play	S90_Apex
+66584	iHunt Tian P3000	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L17	Google Play	Tian_P3000
+66585	iHunt Titan P10000 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L7264	Google Play	iHunt Titan P10000 Pro
+66586	Ikimobile BLESS GO55	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L7133	Google Play	BLESS_GO55
+66587	i-Mobile i-STYLE 713	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L9809	Google Play	i-STYLE 713
+66588	imose BAM-II	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3255	Google Play	BAM-II
+66589	Inco Bloom4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3417	Google Play	Bloom4
+66590	Inco eco s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3651	Google Play	eco_s
+66591	Inco Horizon +	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L1025	Google Play	Horizon +
+66592	Inco Horizon S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L1007	Google Play	Horizon_S
+66593	Inco MATTER	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L5261	Google Play	MATTER
+66594	Infinix Hot 60 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L4489	TAC	35169920
+66595	Infinix Note 50S 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/phablet-1.yml#L6148	TAC	35489522
+66596	INFONE XE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10436	Google Play	INFONE XE
+66597	iNFONE X RAINBOW	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L8561	Google Play	X_RAINBOW
+66598	INOI A126	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L4513	Google Play	A126
+66599	INOI A151	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L4337	Google Play	A151
+66600	INOI A181	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L6701	Google Play	A181_Plus
+66601	Intex T1 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4243	Google Play	INTEX ELYT DUAL
+66602	Invens Eager	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5315	Google Play	Eager
+66603	Ipro Amber8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9338	Google Play	Amber8
+66604	Ipro Benny10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9294	Google Play	Benny10
+66605	Ipro Kylin50i	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L7193	Google Play	Kylin50i
+66606	Ipro Phonenix50S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L5973	Google Play	Phonenix50S
+66607	Ipro S200M	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L8623	Google Play	S200M
+66608	Ipro S401A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L4409	Google Play	S401A
+66609	Ipro S501A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L2409	Google Play	S501A
+66610	Ipro S501APlus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L4927	Google Play	S501APlus
+66611	Ipro SAMBA65S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L9224	Google Play	SAMBA65S
+66612	iReplace Frog One	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10328	Google Play	FrogOne
+66613	Iris IS2 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L3201	Google Play	IS2PLUS
+66614	Iris IS6Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L7625	Google Play	IS6Plus
+66615	Iris VOX POP plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L701	Google Play	VOX POP plus
+66616	ITELMOBILE GP10X2019	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L7277	Google Play	GP10X2019
+66617	itel P41	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8859	Google Play	itel P41
+66618	Jinga Hit4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L71	Google Play	Hit4G
+66619	Jivi Prime P4442	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L5539	Google Play	Prime P4442
+66620	Kalley Black E	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L3771	Google Play	Black_E
+66621	Kalley Black G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L9816	Google Play	Black G
+66622	Kalley Black G 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9510	Google Play	Black_G_2
+66623	Kalley BLACK PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3399	Google Play	BLACK_PRO
+66624	Kalley Black X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L3617	Google Play	Black X
+66625	Kalley Black Z	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9438	Google Play	Black_Z
+66626	Kalley Gold Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L773	Google Play	GOLD_PRO
+66627	Kalley SILVER MAX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L1961	Google Play	SILVER_MAX
+66628	Kalley Silver Max Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L9708	Google Play	Silver Max Lite
+66629	Kalley Silver Max Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L10716	Google Play	Silver Max Pro
+66630	Kalley Silver Max Pro 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L7673	Google Play	Silver_Max_Pro_2
+66631	Karbonn A45 Indian	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8492	Google Play	A45 Indian
+66632	Karbonn Aura Seek Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L6259	Google Play	Aura Sleek Plus
+66633	Kempler Strauss Alumini 3 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L7327	Google Play	Alumini_3_Plus
+66634	Kenbo E61Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L1133	Google Play	E61Pro
+66635	Kenbo O61	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10544	Google Play	O61
+66636	Kenbo O71	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10526	Google Play	O71
+66637	Kingsun F1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L6939	TAC	86621902
+66638	Kiowa A5 CRISTAL	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4127	Google Play	A5_CRISTAL
+66639	Kiowa S5 CRISTAL	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4091	Google Play	S5_CRISTAL
+66640	Kiowa X4 CRISTAL	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4109	Google Play	X4_CRISTAL
+66641	Klipad KL500	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L7893	Google Play	KL500
+66642	Klipad KL505	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L6448	Google Play	KL505
+66643	Klipad KL600	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L1979	Google Play	KLIPAD_KL600
+66644	Klipad KL601	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L7911	Google Play	KL601
+66645	Klipad V355	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L1961	Google Play	KLIPAD_V355
+66646	Klipad V355B	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L1943	Google Play	KLIPAD_V355B
+66647	Klipad V356	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8186	Google Play	V356
+66648	Klipad V356B	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8168	Google Play	V356B
+66649	KODAK SMARTWAY L1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L11270	Google Play	KODAK_SMARTWAY_L1
+66650	KODAK SMARTWAY L1 PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L11234	Google Play	KODAK SMARTWAY L1 PRO
+66651	Kodak SMARTWAY L2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L11288	Google Play	SMARTWAY L2
+66652	Kodak SMARTWAY M2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L11252	Google Play	KODAK SMARTWAY M2
+66653	Kodak Smartway T1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L2427	Google Play	Smartway_T1
+66654	KODAK SMARTWAY T2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L9331	Google Play	KODAK_SMARTWAY_T2
+66655	KODAK SMARTWAY T3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L2843	Google Play	KODAK SMARTWAY T3
+66656	KODAK SMARTWAY X2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9686	Google Play	KODAK_SMARTWAY_X2
+66657	Kogan Agora Go	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L6911	Google Play	Agora Go
+66658	Konrow EASY K55	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L1201	Google Play	EASY K55
+66659	Konrow SOFT5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L2101	Google Play	SOFT5
+66660	Konrow SWEET5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L4591	Google Play	SWEET5
+66661	Koobee K60	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L8479	Google Play	K60
+66662	KRIP K700A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L6795	Google Play	K700A
+66663	Krono NET ALPHA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L4597	Google Play	NET ALPHA
+66664	Krono NET HIT	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L4579	Google Play	NET HIT
+66665	Krono NET TITAN	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L9286	Google Play	NET_TITAN
+66666	K-Touch Pace 2 Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L5285	Google Play	Pace 2 Lite
+66667	KT Tech TAKE SUIT	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L6903	Google Play	KM-E100
+66668	Kyocera あんしんスマホ	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L337	Google Play	KY-51B
+66669	Kzen Lamia L01	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L8993	Google Play	Lamia L01
+66670	Laiq GLAM	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L7673	Google Play	LAIQ Glam
+66671	Lanix Ilium Alpha 1TT	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L7121	Google Play	Ilium Alpha 1T
+66672	Lanix Ilium X500B	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L1997	Google Play	Ilium X500B
+66673	Lanix Llium L910	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L1547	Google Play	Ilium L910
+66674	Lanix X400	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L2749	Google Play	ILIUM X400
+66675	Lark Cumulus 5.5 HD	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L7439	Google Play	Cumulus_5.5_HD
+66676	Lark Cumulus 6 HD	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L7457	Google Play	Cumulus_6_HD
+66677	Lark Impress Noda	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8060	Google Play	Impress_Noda
+66678	Lava A76Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5811	Google Play	A76Plus
+66679	Lava iris31	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L7787	Google Play	iris 31
+66680	Lava iris53	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L9007	Google Play	iris53
+66681	Lava iris60	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L8989	Google Play	iris60
+66682	Lava iris60c	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L2967	Google Play	iris60c
+66683	Lava iris88 go	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L7679	Google Play	iris88_go
+66684	Lava LZG01	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L8845	Google Play	LAVA LZG01
+66685	Lava P7plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L821	Google Play	P7plus
+66686	Leader Phone Alphatel T1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L4837	Google Play	Alphatel_T1
+66687	Leader Phone INFINITY light	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L9014	Google Play	INFINITY_light
+66688	Leader Phone N-45	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5883	Google Play	N-45
+66689	Leader Phone N-45 light	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5901	Google Play	N-45 light
+66690	Leader Phone Vyper	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L503	Google Play	Vyper
+66691	Leagoo Z9A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L7499	Google Play	Z9A
+66692	LENIX Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1727	Google Play	LENIX Pro
+66693	Lenovo A369	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L2195	Google Play	Lenovo A369
+66694	Lenovo K520	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L9261	Google Play	Lenovo K520
+66695	Lephone S104G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4945	Google Play	S104G
+66696	LG K8 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L4977	TAC	35798607
+66697	LGL22	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L8513	Google Play	LGL22
+66698	LGE Optimus Black	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L5121	Google Play	LGL85C
+66699	LGE Optimus Core	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L5139	Google Play	LGL86C
+66700	LGE Optimus Vu	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L5875	Google Play	LG-P895
+66701	LG Pecan	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L5641	Google Play	LG-P350
+66702	LG Spray	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L4537	TAC	35592906
+66703	LG X330T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L6953	TAC	35642404
+66704	Logic Instrument Fieldbook F1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9020	Google Play	Logic Instrument Fieldbook F1
+66705	Logicom Le Fizz	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L431	Google Play	Le Fizz
+66706	Logicom Le Link	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L845	Google Play	Le Link
+66707	Logicom L-EMENT500	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4523	Google Play	L-EMENT500L
+66708	Logicom L-ITE 506 HD	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4595	Google Play	L-ITE 506 HD
+66709	Logicom VRBOT552PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3287	Google Play	VR BOT 552 PLUS
+66710	Logicom Yuno	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L123	Google Play	Yuno
+66711	Lovme X22	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L8629	TAC	86050702
+66712	Lovme X50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L8557	TAC	86066902
+66713	Lovme X6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L8647	TAC	86643501
+66714	Lumitel L9502	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5611	Google Play	L9502
+66715	Lumitel L9503	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5629	Google Play	L9503
+66716	LUMUS INNOSR545	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L1565	Google Play	INNOSR545
+66717	LUMUS NEOSC600	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L8389	Google Play	NEOSC600
+66718	LUMUS NEOSR620	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L8407	Google Play	NEOSR620
+66719	LUNA G6E	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L5103	Google Play	LUNA G6E
+66720	M4tel R2 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L3345	Google Play	R2_Plus
+66721	Mafe M825	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L5795	Google Play	M825
+66722	Majestic JACK	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L7725	Google Play	JACK
+66723	Majestic JOE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9921	Google Play	JOE
+66724	Mascom S750	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3989	Google Play	Mascom S750
+66725	MASCOM SS289	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L2945	Google Play	MASCOM SS289
+66726	MASCOM WS517	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L1345	Google Play	MASCOM WS517
+66727	Masstel Juno Q3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L2393	Google Play	Masstel_Juno_Q3
+66728	Masstel Juno Q7	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L5531	Google Play	Juno Q7
+66729	Masstel LT52	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L5867	Google Play	Masstel LT52
+66730	Masstel N535	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L5849	Google Play	Masstel N535
+66731	Masstel X9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L2681	Google Play	Masstel_X9
+66732	Maxcom MS453	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L4445	Google Play	MS453
+66733	Maxcom MS457	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L4481	Google Play	MS457
+66734	Maxcom MS457PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L4499	Google Play	MS457PLUS
+66735	Maxcom MS514	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L4535	Google Play	MS514
+66736	Maxcom MS571	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L3687	Google Play	MS571
+66737	Maxcom MS572	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L3705	Google Play	MS572
+66738	Maxcom MS651	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L5861	Google Play	MS651
+66739	Maxcom RS-401	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4981	Google Play	RS-401
+66740	Maxtron S9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L6461	Google Play	S9
+66741	Maxwest MX-N62	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L7149	Google Play	NITRO N62
+66742	Maxwest Nitro 4N LTE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L1349	Google Play	Nitro 4N LTE
+66743	Maxwest Nitro 5X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L4965	Google Play	Nitro_5X
+66744	Maze speed M1582C MAX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L7588	Google Play	M1582C_MAX
+66745	Maze speed MS5424G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L9494	Google Play	MS5424G
+66746	Maze speed MS5514G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L9111	Google Play	MS5514G
+66747	MDC Store M300 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-8.yml#L9379	Google Play	M300 4G
+66748	MDC Store MDC GrandPro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L7394	Google Play	Grand Pro
+66749	MDC Store Nova Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L3091	Google Play	Nova Pro
+66750	MDC Store Prime S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L9538	Google Play	Prime_S
+66751	meanIT X1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L341	Google Play	meanIT_X1
+66752	meanIT X6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L377	Google Play	meanIT_X6
+66753	Medion E5504	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L3137	Google Play	MEDION B5530
+66754	Medion X5520	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L1259	Google Play	B5532
+66755	Meizu 6T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L3163	Google Play	Meizu 6T
+66756	Me Mobile Grace 9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L7671	Google Play	Grace 9
+66757	M-Horse C68	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L8302	Google Play	C68
+66758	Micromax A62	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L4013	Google Play	Micromax A62
+66759	Micromax C2A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L6241	Google Play	Micromax C2A
+66760	Mintt CoolMintt A3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4589	Google Play	CoolMinttA3
+66761	Mintt CoolMinttA5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9236	Google Play	CoolMinttA5
+66762	Mintt CoolMintt Blaze 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L10041	Google Play	CoolMintt Blaze 2
+66763	Mintt CoolMinttM2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4625	Google Play	CoolMinttM2
+66764	Mintt COOLMINTT NIU	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L2817	Google Play	COOLMINTT NIU
+66765	Mintt COOLMINTT X7	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L8535	Google Play	COOLMINTT X7
+66766	MinttM3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L9404	Google Play	Mintt M3
+66767	Mintt ULTRAMINTT A5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L9483	Google Play	ULTRAMINTT A5
+66768	Mintt ULTRAMINTT A6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L8463	Google Play	ULTRAMINTT A6
+66769	Mintt ULTRAMINTT P3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4553	Google Play	COOLMINTT P3
+66770	Mintt Ultramintt R1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4571	Google Play	Ultramintt R1
+66771	Mintt UltraMinttS2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L4643	Google Play	UltraMinttS2
+66772	Mintt ULTRAMINTT X6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9524	Google Play	ULTRAMINTT X6
+66773	Mintt ULTRAMINTT Y5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9398	Google Play	ULTRAMINTT Y5
+66774	Mint VirGo	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9057	Google Play	Mint VirGo
+66775	Mione PUBG 1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L6944	Google Play	Mione_PUBG_1
+66776	Mito A10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L4589	Google Play	MITO A10
+66777	MITO A19 1GB	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4127	Google Play	MITO_A19_1GB
+66778	MITO A19 2GB	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4109	Google Play	MITO_A19_2GB
+66779	MITO A21	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L4145	Google Play	MITO A21
+66780	Mito A35	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L4977	Google Play	Mito_A35
+66781	Mito A36 W1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L5333	Google Play	MITO_A36_W1
+66782	Mito A37 Z1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L9045	Google Play	MITO_A37_Z1
+66783	Mito T5091A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L4607	Google Play	MITO A16
+66784	M-KOPA M10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L9481	Google Play	M-KOPA M10
+66785	M-KOPA S34	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L9120	Google Play	S34
+66786	M-KOPA X3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L9102	TAC	35523788
+66787	Mobell NOVA P3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L6833	Google Play	NOVA P3
+66788	Mobell S50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L9403	Google Play	Mobell S50
+66789	MobiiStar LAI YUNA 1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L1623	Google Play	mobiistar LAI YUNA 1
+66790	MobiiStar LAI Z2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L1721	Google Play	mobiistar_LAI_Z2
+66791	MobiiStar LAI Zoro 3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L7729	Google Play	mobiistar LAI ZORO 3
+66792	MobiiStar X1 Dual	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L2787	Google Play	X1 Dual
+66793	MobiiStar XQ Dual	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3455	Google Play	XQ Dual
+66794	MobiiStar ZUMBO S2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L2111	Google Play	mobiistar Zumbo S2
+66795	Mobiwire Hotah	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L881	Google Play	Hotah
+66796	Mobiwire Kicka 4 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L755	Google Play	Kicka_4_Plus
+66797	Mobiwire Kicka Zoom	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L9059	Google Play	Kicka Zoom
+66798	Mobiwire Lonan	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L845	Google Play	Lonan
+66799	Mobiwire Smart C11	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L9097	Google Play	Smart C11
+66800	Mobiwire Smart N12	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L9061	Google Play	SmartN12
+66801	Mobiwire Smart P24	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L7192	Google Play	Smart_P24
+66802	Mobiwire V Smart 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L6879	Google Play	V Smart 2
+66803	Motorola Moto Razr 50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L6310	TAC	35250930
+66804	motorola razr (2020)	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L881	Google Play	motorola razr (2020)
+66805	Motorola Solutions LEX L11	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L3579	Google Play	LEX L11a
+66806	Movitel M8414	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8913	Google Play	M8414
+66807	Movitel M8415	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8931	Google Play	M8415
+66808	Movitel M8416	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8949	Google Play	M8416
+66809	Movitel M8418	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8967	Google Play	M8418
+66810	Movitel M8421	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9150	Google Play	M8421
+66811	Movitel M8601	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8985	Google Play	M8601
+66812	Movitel M9101A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9039	Google Play	M9101A
+66813	Movitel M9101B	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9021	Google Play	M9101B
+66814	Movitel M9103	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9003	Google Play	M9103
+66815	Movitel M9106	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9096	Google Play	M9106
+66816	Mpman PH604	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L7313	Google Play	PH604
+66817	MTC 982	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L2471	Google Play	MTC 982
+66818	MTC Osmartphona	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L9296	Google Play	Osmartphona
+66819	MTC Vodafone Smart mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L2399	Google Play	MTC 970H
+66820	M-tech Eros Star	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L7541	Google Play	Eros_Star
+66821	MTT Smart Fun	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L5069	Google Play	M.T.T. Smart Fun
+66822	MyPhone (PL) C-Smart pix	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L8671	Google Play	C-Smart_pix
+66823	MyPhone (PL) Cube LTE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L6025	Google Play	CUBE_LTE
+66824	MyPhone (PL) Hammer AXE PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-9.yml#L8851	Google Play	Hammer AXE Pro
+66825	MyPhone (PL) myPhone	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5099	Google Play	Q_Smart_BE
+66826	MyPhone (PL) myPhone Luna II	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L5657	Google Play	LUNA_II
+66827	MyPhone (PL) myPhone Pocket	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L6263	Google Play	Pocket
+66828	MyPhone (PL) myPhone Q-Smart Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10058	Google Play	Q-Smart_Plus
+66829	MyPhone (PL) Prime 4 Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L1961	Google Play	Prime_4_Lite
+66830	Myros E70 Ultra	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5333	Google Play	E70 Ultra
+66831	Nanho F101	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L7401	Google Play	F101
+66832	Naomi Phone Ambar	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5793	Google Play	NAOMIPHONE Ambar
+66833	NASCO SNAP PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L6771	Google Play	SNAP_PRO
+66834	Navcity NP-752GO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5685	Google Play	NP-752Go
+66835	Navon Pure Micro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L5525	Google Play	Pure Micro
+66836	Navon Spirit Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L251	Google Play	Spirit_Plus
+66837	Navon Supreme Chief	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L285	Google Play	Supreme Chief
+66838	Navon Supreme Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L375	Google Play	Supreme_Pro
+66839	Navon Supreme Pure	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L393	Google Play	Navon Supreme Pure
+66840	Navon Supreme Pure Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L411	Google Play	Supreme_Pure_Plus
+66841	Neffos C7 Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L269	Google Play	Neffos C7 Lite
+66842	Neffos C7s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L7849	Google Play	Neffos C7s
+66843	Neffos C9s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L7831	Google Play	Neffos C9s
+66844	Neffos N1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L1165	Google Play	Neffos N1
+66845	Neffos TP703A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L3255	Google Play	Neffos C5a
+66846	Neffos TP704A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L3273	Google Play	Neffos C5s
+66847	Neffos TP705	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L3579	Google Play	Neffos_C7A
+66848	Neffos X20	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L2986	Google Play	Neffos X20
+66849	Neffos X20 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L1237	Google Play	Neffos X20 Pro
+66850	Neffos Y5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L1273	Google Play	Neffos Y5
+66851	Neffos Y50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L1291	Google Play	Neffos Y50
+66852	Neffos Y5s	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L1327	Google Play	Neffos Y5s
+66853	Newsday A1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5109	Google Play	Newsday_A1
+66854	Newsday A2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5091	Google Play	Newsday_A2
+66855	Newsday E1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L5073	Google Play	Newsday_E1
+66856	Newsday N2+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L6941	Google Play	Newsday_N2+
+66857	Nokia Lumia 520T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L2794	TAC	35671605
+66858	Nokia Lumia 720T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L3046	TAC	35668205
+66859	Nous Optimum	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L4052	Google Play	NS5008
+66860	Novey Alpha A16	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L5390	Google Play	Alpha A16
+66861	Novey Pro K10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L4459	Google Play	Pro K10
+66862	NuAns NEO [Reloaded]	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L1577	Google Play	NEO [Reloaded]
+66863	NYX Mobile ARGON	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L5159	Google Play	ARGON
+66864	NYX Mobile BLINK	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L4253	Google Play	BLiNK
+66865	NYX Mobile GLAM	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L7989	Google Play	GLAM
+66866	NYX Mobile GO-X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4441	Google Play	GO-X
+66867	NYX Mobile NOBA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L4415	Google Play	NOBA
+66868	NYX Mobile REX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L4469	Google Play	Rex
+66869	NYX Mobile TQ14	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L1489	Google Play	TQ14
+66870	Obi OBJ SJ1.5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-10.yml#L5099	Google Play	SJ1-5
+66871	OMIX X2032	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L8175	Google Play	O1 Neo
+66872	OMIX X2033	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L8193	Google Play	O1 Icon
+66873	OMIX X2034	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L9357	Google Play	X2034
+66874	OMIX X300	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L8947	Google Play	OMIX X300
+66875	OMIX X400	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L2695	Google Play	X400
+66876	OMIX X5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L681	Google Play	X5
+66877	OMIX X500	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L1673	Google Play	OMIX X500
+66878	Onkyo DP-CMX1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L2139	Google Play	DP-CMX1
+66879	Ophone Active 5.0	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L8363	Google Play	Active 5.0
+66880	Ophone Beeta 4 0	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L8345	Google Play	Beeta_4_0
+66881	Ophone Sigma 4 0	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L8327	Google Play	Sigma_4_0
+66882	Oppo A33m	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L8576	Google Play	OPPO A33m
+66883	OPPO A72n 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L7875	TAC	86780105
+66884	Oppo A73t	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L3555	Google Play	OPPO A73t
+66885	Oppo A83t	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L4905	Google Play	OPPO A83t
+66886	Oppo N1T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/phablet.yml#L1452	Google Play	N1T
+66887	Oppo R2010	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L515	Google Play	R2010
+66888	Oppo R7005	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L649	Google Play	R7005
+66889	Oppo R7007	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L667	Google Play	R7007
+66890	Oppo R7Plusf	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L633	Google Play	R7plusf
+66891	Oppo R8200	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L753	Google Play	R8200
+66892	Oppo R8205	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L769	Google Play	R8205
+66893	Oppo R8207	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L785	Google Play	R8207
+66894	Oppo R829T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L837	Google Play	R829T
+66895	Oppo R830	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L855	Google Play	R830
+66896	Oppo R830S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L871	Google Play	R830S
+66897	OPPO Ulike 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L5561	TAC	86922601
+66898	Orange Dive 30	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L1659	Google Play	Orange Dive 30
+66899	Orange Dive72	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L1695	Google Play	Orange-Dive72
+66900	Orange Mahpee	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L1913	Google Play	Orange Mahpee
+66901	Orange Neva play	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L1875	Google Play	Orange Neva play
+66902	Orange Neva zen	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L2569	Google Play	Orange Neva zen
+66903	Orange Rise 30	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L1929	Google Play	Orange Rise 30
+66904	Orange Rise31	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L1947	Google Play	Orange-Rise31
+66905	Orange Rise32	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L1965	Google Play	Orange Rise32
+66906	Orange Rise 35	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L3723	Google Play	Orange Rise 35
+66907	Orange Rise 40	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L2019	Google Play	Orange Rise 40
+66908	Orange Rise52	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L2055	Google Play	Orange-Rise52
+66909	Orange Rise 53	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L2073	Google Play	Orange Rise 53
+66910	Orange Zilo	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L8071	Google Play	Zilo
+66911	Ordissimo LeNumero2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9308	Google Play	LeNumero2
+66912	OSCAL FLAT 1C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L7876	Google Play	FLAT 1C
+66913	OSCAL PILOT 5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L9571	Google Play	PILOT 5
+66914	OSCAL PILOT 6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L9589	Google Play	PILOT 6
+66915	OTTO CR05	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10508	Google Play	OTTO CR05
+66916	Oukitel WP56	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L5391	Google Play	WP56
+66917	Packard Bell DAYTONA-G12	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L4979	Google Play	DAYTONA-G12
+66918	Panasonic P6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3797	Google Play	Panasonic P6
+66919	Pantech AT1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L4996	Google Play	IM-T100K
+66920	Pantech IM-100GN	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L1841	Google Play	IM-100GN
+66921	Pantech IM-100K	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L1823	Google Play	IM-100K
+66922	Pantech IM-100S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L1805	Google Play	IM-100S
+66923	Pantech IM-A910K	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L8745	Google Play	IM-A910K
+66924	Pantech IM-A910L	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L8727	Google Play	IM-A910L
+66925	Pantech IM-A910S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L8709	Google Play	IM-A910S
+66926	Parrot Mobile Xplorer 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L2285	Google Play	Xplorer_2
+66927	PCD Argentina P63L	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L4463	Google Play	P63L
+66928	Philco Hit Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L449	Google Play	Hit Max
+66929	Philco HIT P10a	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3435	Google Play	HIT P10a
+66930	Philco Hit P12	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L2317	Google Play	Hit P12
+66931	Philco P13	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L3793	Google Play	Hit P13
+66932	Philco PCS02	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L8179	Google Play	PCS02
+66933	Polaroid SIGMA 5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L4357	Google Play	SIGMA-5
+66934	POPTEL P9000 MAX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L13590	Google Play	P9000_MAX
+66935	Positivo Q20	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L8953	Google Play	Positivo Q20
+66936	Positivo Slim	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L5629	Google Play	Positivo Slim
+66937	Positivo Twist 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L1925	Google Play	Twist 4G
+66938	Positivo Twist 4 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9024	Google Play	Twist 4 Pro
+66939	Positivo Ypy S450	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L4926	Google Play	YPY_S450
+66940	Premio Axe	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L4729	Google Play	Axe
+66941	Premio AXE II	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L6077	Google Play	AXE_II
+66942	Premio P420	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L3281	Google Play	Premio P420
+66943	Premio P451	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L3299	Google Play	Premio P451
+66944	PREMIO S50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2741	Google Play	PREMIO S50
+66945	Premio X70-2021	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L3217	Google Play	X70-2021
+66946	Premio X750-2021	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L2871	Google Play	X75-2021
+66947	Prestigio PSP3502DUO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L4854	Google Play	PSP3502DUO
+66948	Proline FalconXL	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L5141	Google Play	Proline_FalconXL
+66949	QBell QPHONE 10 1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L5500	Google Play	QPHONE_10.1
+66950	QMobile i6 Metal HD	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L8051	Google Play	i6 Metal HD
+66951	QMobile J5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L9125	Google Play	J5
+66952	QMobile JazzX JS7 PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L1565	Google Play	JazzX JS7 PRO
+66953	QMobile Rocket Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L5269	Google Play	Rocket Pro
+66954	QMobile S1 PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L9968	Google Play	QMobile S1 PRO
+66955	QMobile S2 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L7927	Google Play	S2 Pro
+66956	QMobile S9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L5127	Google Play	S9
+66957	QMobile V6 Metal	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8114	Google Play	V6_Metal
+66958	QMobile V7 Metal	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L7337	Google Play	V7_Metal
+66959	QMobile X1S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L5968	Google Play	Noir X1S
+66960	QMobile X33	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L9842	Google Play	QMobile X33
+66961	QMobile X700 PRO Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L9806	Google Play	QMobile X700 PRO Lite
+66962	QMobile Z10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L6022	Google Play	QMobile Z10
+66963	QMobile Z9 Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L1543	Google Play	Z9 Plus
+66964	Qtouch Q05A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L6947	Google Play	Q05A
+66965	Qtouch Q85	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L9081	Google Play	Qtouch_Q85
+66966	Qtouch QS31	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L8631	Google Play	QS31
+66967	Qtouch QS701	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5009	Google Play	QS701
+66968	Quantum Fit	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L5356	Google Play	Quantum Fit
+66969	Quantum Mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L5392	Google Play	Quantum Mini
+66970	Quantum Qrash	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L8373	Google Play	Qrash
+66971	Quantum UP	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L5471	Google Play	Quantum UP
+66972	Quatro 10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L5071	Google Play	Quatro 10
+66973	QUBO Hermes	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L2423	Google Play	Hermes
+66974	QUBO MINERVA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L5297	Google Play	MINERVA
+66975	QUEST RAPTOR	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10238	Google Play	RAPTOR
+66976	RAVOZ V2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L1023	Google Play	RAVOZ V2
+66977	RAVOZ V5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L4039	Google Play	RAVOZ V5
+66978	Raylandz XPOWER P6000	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L10490	Google Play	XPOWER_P6000
+66979	Realme 13 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L773	TAC	86948307
+66980	Realme 13 Pro 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L6166	TAC	86908707
+66981	Realme X7 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L7822	TAC	86889705
+66982	Reeder S23 Pro Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L3303	Google Play	S23 Pro Max
+66983	Remdun RD16Q	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L9043	Google Play	RD16Q
+66984	Remdun RD86E	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L13446	Google Play	RD86E
+66985	Rinno R505	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-11.yml#L8918	Google Play	R505
+66986	RT Project popper2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L6097	Google Play	popper2
+66987	Ruio i7Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8708	Google Play	i7Plus
+66988	Ruio S4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5225	Google Play	RUIO_S4
+66989	RUIO S518	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L4855	Google Play	S518
+66990	RUIO S5506	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L7121	Google Play	S5506
+66991	Ruio S5Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L5243	Google Play	Ruio_S5Plus
+66992	Safaricom ET Kimem	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L8427	Google Play	Safaricom ET Kimem
+66993	Safaricom Neon Ultra 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L9499	Google Play	Neon Ultra 2
+66994	Sagem myC5-2v	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/feature_phone.yml#L807	TAC	35732500
+66995	Samsung Europa	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-13.yml#L6169	Google Play	GT-I5500L
+66996	Samsung SGH-A737	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-13.yml#L6889	TAC	35409402
+66997	Sansui Fun	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2075	Google Play	Sansui Fun
+66998	Sansui Nova	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2165	Google Play	Sansui_Nova
+66999	Sansui Switch	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2039	Google Play	Sansui_Switch
+67000	Seatel T8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L4803	Google Play	Seatel T8
+67001	Seatel V8A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L4785	Google Play	Seatel V8A
+67002	Seatel V8E	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L4767	Google Play	Seatel V8E
+67003	SELFIX ES732 EXPERIUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L7574	Google Play	SELFIX_ES732_EXPERIUS
+67004	SEMP TCL GO3E	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L647	Google Play	GO3E
+67005	SEMP TCL GO5E	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L665	Google Play	GO5E
+67006	Seuic AUTOID9N	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L2481	Google Play	AUTOID9N
+67007	Seuic CRUISE1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L2375	Google Play	CRUISE1
+67008	SFR STARXTREM3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L323	Google Play	STARXTREM3
+67009	Sharp ADS1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-14.yml#L984	Google Play	SHARP-ADS1
+67010	Sharp AQUOS PHONE f SH-13C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L1041	Google Play	SH-13C
+67011	Sharp AQUOS PHONE SH-01D	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L2969	Google Play	SH-01D
+67012	Sharp AQUOS PHONE sv SH-10D	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-14.yml#L2116	Google Play	SH-10D
+67013	SHIFT6m	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone.yml#L4553	Google Play	SHIFT6m
+67014	SHIFT6mq	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9704	Google Play	SHIFT6mq
+67015	SHIFTphone 8	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1617	Google Play	SHIFTphone 8
+67016	Siragon SP-5250	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L359	Google Play	SP-5250
+67017	Siragon SP-5300	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L9313	Google Play	SP-5300
+67018	Siragon SP-5400	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L8980	Google Play	SP-5400
+67019	Siragon SP-5450	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L7873	Google Play	SP-5450
+67020	Siragon SP-6100	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9168	Google Play	SP-6100
+67021	Siragon SP-6150	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-7.yml#L9241	Google Play	SP-6150
+67022	Smadl Safari	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2237	Google Play	Safari
+67023	Smart Coral 4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4325	Google Play	Coral 4
+67024	SMARTEX M512	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L9421	Google Play	M512
+67025	Smartex M520	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8571	Google Play	M520
+67026	Smartex M700	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8895	Google Play	M700
+67027	Smart Notrino	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L6851	Google Play	Notrino
+67028	Smart PRIME II	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L269	Google Play	Smart PRIME II
+67029	Smart Slide Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L7484	Google Play	Slide Lite
+67030	Soda E1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L9881	Google Play	soda E1
+67031	Soda FIRE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L9899	Google Play	soda FIRE
+67032	Soda s2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L9863	Google Play	soda S2
+67033	SOHO STYLE SS5214G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L3543	Google Play	SS5214G
+67034	SOHO STYLE SS5314G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L3651	Google Play	SS5314G
+67035	SOHO STYLE SS5424G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L3669	Google Play	SS5424G
+67036	SOLO Inspire U5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8816	Google Play	Inspire_U5
+67037	SOLO Inspire U5 PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8834	Google Play	Inspire_U5_PLUS
+67038	Sony Xperia Mini Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-14.yml#L4826	TAC	35821704
+67039	SoshPhone	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L4437	Google Play	SoshPhone
+67040	Spectra J3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1705	Google Play	Spectra_J3
+67041	Spice Stellar Mi-506	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L8391	Google Play	Spice Mi-506
+67042	Spice Victor5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L7621	Google Play	Xlife-Victor5
+67043	Spurt K800	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L3087	Google Play	Spurt K800
+67044	Starlight C Note	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L4639	Google Play	C_Note
+67045	Starlight C Note Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L8441	Google Play	C_Note_Pro
+67046	Starlight GioneeStar	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L2860	Google Play	GioneeStar
+67047	Starlight I Star Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L1439	Google Play	I_STAR_PLUS
+67048	Starlight I star two	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8636	Google Play	I star two
+67049	Starlight Milan Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L3399	Google Play	Milan_Pro
+67050	Starlight My star 18	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L1809	Google Play	My_star_18
+67051	Starlight My Star X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L8405	Google Play	My_Star_X
+67052	Starlight RIO STAR	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L8423	Google Play	RIO STAR
+67053	Starlight Star Mix 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L6547	Google Play	Star_Mix_2
+67054	Starlight VENUS PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L1964	Google Play	VENUS_PLUS
+67055	S-tell P750i	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L7821	Google Play	P750i
+67056	STF Mobile AERIAL	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L5431	Google Play	AERIAL
+67057	STF Mobile AERIAL PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-13.yml#L8440	Google Play	AERIAL PLUS
+67058	STF Mobile BLOCK 3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L575	Google Play	BLOCK 3
+67059	STF Mobile BLOCK 3 mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L9124	Google Play	BLOCK 3 mini
+67060	STF Mobile BLOCK GO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L557	Google Play	BLOCK GO
+67061	STF Mobile BLOCK MINI	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L9142	Google Play	BLOCK_MINI
+67062	STF Mobile Fractal	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-13.yml#L8458	Google Play	Fractal
+67063	STF Mobile Joy Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L13374	Google Play	Joy Pro
+67064	Strawberry SX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L6207	Google Play	SX
+67065	Stylo 521	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L2661	Google Play	Stylo_521
+67066	Stylo APEX 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L2763	Google Play	APEX_5G
+67067	Stylo BOLD PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L5791	Google Play	BOLD_PLUS
+67068	Stylo DVK82 Mercury	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L4517	Google Play	DVK82 Mercury
+67069	STYLOF1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4487	Google Play	STYLO F1
+67070	Stylo Ithemba	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L7723	Google Play	Ithemba
+67071	Stylo LIFE 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L8461	Google Play	LIFE_2
+67072	Stylo Luna	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L8811	Google Play	Luna
+67073	Stylo MARVEL	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L2781	Google Play	STYLO MARVEL
+67074	Stylo MOSCOW	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L3127	Google Play	MOSCOW
+67075	Stylo RAIN	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L9597	Google Play	STYLO RAIN
+67076	Stylo S49 ECO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L3629	Google Play	S49 ECO
+67077	Stylo S49 POISE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L3595	Google Play	S49_POISE
+67078	Stylo S50 BOLD	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L2551	Google Play	S50_BOLD
+67079	Stylo S56 Mist	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L7777	Google Play	S56 MIST
+67080	Stylo S57 ALURE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4577	Google Play	S57_ALURE
+67081	Stylo S57 AZURE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4559	Google Play	S57_AZURE
+67082	Stylo S61 JAZZ	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L5935	Google Play	S61 JAZZ
+67083	Stylo S9 TOPAZ	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L4523	Google Play	STYLO_S9_TOPAZ
+67084	Stylo SATURN	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L1133	Google Play	SATURN
+67085	Stylo SONIC	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L8873	Google Play	STYLO SONIC
+67086	Stylo SWIFT 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L4370	Google Play	SWIFT_4G
+67087	Stylo VS5502	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L3093	Google Play	VS5502
+67088	Sun King EZ 1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L9084	Google Play	EZ 1
+67089	Supraim SN10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L9061	Google Play	SN10
+67090	Swipe Elite Dual	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9219	Google Play	EliteDual
+67091	swisstone SD 510	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L4033	Google Play	swisstone SD 510
+67092	Symphony Roar A50	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L2567	Google Play	Roar_A50
+67093	Symphony Z32	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L4473	Google Play	Symphony Z32
+67094	TAG Tech Phone	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L8391	TAC	35514840
+67095	Tambo TA-10	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3203	Google Play	TA-10
+67096	Tambo TA-20	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3167	Google Play	TA-20
+67097	Tambo TA-60	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3275	Google Play	TA-60
+67098	TCL 7040N	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L1397	TAC	01431600
+67099	TCL W939	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L1801	TAC	86301501
+67100	Techpad M5Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L13356	Google Play	M5Plus
+67101	Techpad Note 4CAM	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3437	Google Play	NOTE 4CAM
+67102	Tecno Mobile Spark 40	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L9303	TAC	35080647
+67103	Teeno A1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L773	Google Play	A1
+67104	TEENO i12	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-5.yml#L9722	Google Play	TEENO_i12
+67105	TEENO S9	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L755	Google Play	TEENO_S9
+67106	Telefunken TF5X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L6908	Google Play	TF5X
+67107	Telefunken TF6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3593	Google Play	TF6
+67108	Telenor Infinity k2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3959	Google Play	Infinity_k2
+67109	Telma EGO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L4625	Google Play	Telma EGO
+67110	Telma F1 Max 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9843	Google Play	Telma_F1_Max_4G
+67111	Telma F1x4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L4581	Google Play	F1x4G
+67112	Telma Feel Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L7317	Google Play	Feel_Plus
+67113	Telma TITAN	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L4589	Google Play	Telma_Titan_4G
+67114	Telstra T-Inspire 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L1183	TAC	35109520
+67115	Thomson Delight TH201	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2291	Google Play	Delight TH201
+67116	Thomson Friendly TH101	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L3273	Google Play	Friendly_TH101
+67117	Thomson Origin 679	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L2973	Google Play	Origin_679
+67118	Tigers TIS001	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L35	Google Play	TIS001
+67119	Tigers TIS001A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L89	Google Play	TIS001A
+67120	Tigers TIS001B	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L71	Google Play	TIS001B
+67121	Tigers TIS001C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L53	Google Play	TIS001C
+67122	Tigers TIS001-S3	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-4.yml#L10842	Google Play	TIS001-S3
+67123	Tigers TIS001 S4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L8749	Google Play	TIS001_S4
+67124	Timovi Epix	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L3191	Google Play	Epix
+67125	Timovi Infinit Lite 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L2444	Google Play	Infinit_Lite_2
+67126	Timovi Infinit MX	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3995	Google Play	Infinit MX
+67127	Timovi Infinit MX Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L4013	Google Play	Infinit MX Pro
+67128	Timovi Infinit X CAM	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3977	Google Play	Infinit_X_CAM
+67129	Timovi Vision PRO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2759	Google Play	Vision_PRO
+67130	Timovi VISION ULTRA	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2813	Google Play	VISION ULTRA
+67131	Timovi Yeah Go	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L9379	Google Play	Yeah_Go
+67132	T-Mobile REVVL V+ 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L5501	Google Play	REVVL V+ 5G
+67133	T-Mobile Telekom Puls	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L13122	Google Play	Telekom Puls
+67134	T-Mobile T Phone 3 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L4543	TAC	86137608
+67135	TONE e20	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L3979	Google Play	TONE e20
+67136	Trecfone 17 Pro Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L6610	Google Play	17_Pro_Max
+67137	Trident A23 Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L5987	Google Play	A23 Max
+67138	Trident A75 Pro Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L7988	Google Play	Trident A75 Pro Max
+67139	Trifone Passion-1S	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L5579	Google Play	Passion-1S
+67140	Trifone Passion-Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L5597	Google Play	Passion-Plus
+67141	Trifone Passion Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L5615	Google Play	Passion_Pro
+67142	True Alpha 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L10734	Google Play	Alpha 5G
+67143	True SMART 4G Adventure	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L9133	Google Play	SMART 4G Adventure
+67144	True SMART 4G Adventure Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L5197	Google Play	SMART 4G Adventure Pro
+67145	True SMART 4G Champion	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L125	Google Play	SMART 4G Champion
+67146	True SMART 4G GEN C 5.5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L2151	Google Play	SMART 4G GEN C 5.5
+67147	True SMART 4G P1	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L143	Google Play	SMART 4G P1
+67148	True SMART 4G P1 Prime	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L161	Google Play	SMART 4G P1 Prime
+67149	True SMART Champ 4inch	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L9115	Google Play	SMART Champ 4.0
+67150	True SMART MAX 4.0 PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L2205	Google Play	SMART_MAX_4.0_PLUS
+67151	TuCEL TC504B	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L5825	Google Play	TC504B
+67152	Umax VisionBook P50 Plus LTE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2777	Google Play	VisionBook_P50Plus_LTE
+67153	Umax VisionBook P55 LTE Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L3956	Google Play	VisionBook P55 LTE Pro
+67154	Umax VisionBook P55 X2 LTE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2795	Google Play	VisionBook P55 X2 LTE
+67155	UMIDIGI Diamond	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L4692	TAC	35414408
+67156	UNIQCELL A4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-12.yml#L9222	Google Play	UNIQCELL_A4
+67157	Uniqcell UNI GO	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L9507	Google Play	UNI_GO
+67158	Unitech EA500Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-37.yml#L8949	Google Play	EA500Plus
+67159	Unitech EA630	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L4869	Google Play	EA630
+67160	UnoPhone Premier5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L5125	Google Play	Premier5
+67161	UnoPhone Premier5Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L4280	Google Play	Premier5Max
+67162	Venso CX-508	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L6988	Google Play	CX-508
+67163	Venso CX-551	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L7006	Google Play	Venso CX-551
+67164	Vertex Baccara	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L827	Google Play	Baccara
+67165	Vertex Calypso	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L917	Google Play	Impress_Calypso
+67166	Vertex Impress Astra4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L9681	Google Play	Impress_Astra4G
+67167	Vertex Impress Lion (4G)	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L2015	Google Play	Impress_Lion_4G
+67168	Vertex Impress Luck4G NFC	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-24.yml#L9807	Google Play	Impress_Luck4G_NFC
+67169	Vertex Impress Sunset4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-26.yml#L1349	Google Play	Impress_Sunset4G
+67170	Vertex Lion DC	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-18.yml#L2355	Google Play	Lion_DC
+67171	Vertex Lion Dual	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L1079	Google Play	Lion_Dual
+67172	Vertex Luck L 5045 3G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3539	Google Play	Vertex_Luck_L_5045_3G
+67173	Vestel Venus V3 5030	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L3401	Google Play	Venus_V3_5030
+67174	Vestel Venus V3 5570	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L6979	Google Play	Venus_V3_5570
+67175	Vestel Z20	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L7382	Google Play	Venus Z20
+67176	Vgo Tel Ocean9L	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L3965	Google Play	Ocean9L
+67177	VIDA - i512	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L7919	Google Play	VIDA_i512
+67178	Vida V401	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L7955	Google Play	VIDA-V401
+67179	ViewSonic Q5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L4656	Google Play	Viewphone Q5
+67180	VILLAON V20 SE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L8396	TAC	35522893
+67181	Virzo V501C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8150	Google Play	V501C
+67182	Virzo V505c	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8132	Google Play	V505c
+67183	Virzo V608C	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-3.yml#L12674	Google Play	V608C
+67184	Visiontouch Inspire	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L1133	Google Play	Vision Touch Inspire
+67185	Visiontouch Life	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L1115	Google Play	VisionTouchLife
+67186	Viumee EV5 X	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L7649	Google Play	EV5 X
+67187	Viumee EV6 ELITE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L7631	Google Play	EV6 ELITE
+67188	Viumee EV7	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L7685	Google Play	EV7
+67189	Viumee EV7 Play	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L7667	Google Play	EV7_Play
+67190	Viumee EV7 Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L5123	Google Play	EV7_Pro
+67191	Viumee SMART EV5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L179	Google Play	SMART_EV5
+67192	VIVAX Fly6	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-29.yml#L863	Google Play	VIVAX Fly6
+67193	Vivax Point X503	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L8384	Google Play	Point_X503
+67194	Vivo S3+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L7884	TAC	86977201
+67195	Vivo Y04e	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L9190	TAC	86281108
+67196	Vivo Y11d	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-43.yml#L3015	TAC	86083708
+67197	Vivo Y29t 5G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-42.yml#L5841	TAC	86611307
+67198	Vivo Y55A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L3093	Google Play	vivo Y55
+67199	Vivo Y613	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L2139	TAC	86479102
+67200	vivo Y83A	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-40.yml#L7498	Google Play	vivo Y83A
+67201	Vonino Jax N	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L5586	Google Play	JAX_N
+67202	Vonino Xylo P	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-32.yml#L7523	Google Play	Xylo P
+67203	Vonino Xylo T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L1151	Google Play	Xylo_T
+67204	Vonino Zun N	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L6331	Google Play	Zun_N
+67205	Vulcan Tempo 5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L7400	Google Play	VP5004A
+67206	Vulcan VR6031	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-20.yml#L2489	Google Play	VR6031
+67207	Walton LT750	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L3814	Google Play	LT750
+67208	Walton Orbit M20	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L8371	Google Play	Orbit M20
+67209	Walton RX7 Mini	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L3347	Google Play	RX7 Mini
+67210	Wiko PULP FAB	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L2581	Google Play	PULP FAB
+67211	Wiko PULP FAB 4G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L2599	Google Play	PULP FAB 4G
+67212	Winmax PolarH4	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-30.yml#L6115	Google Play	PolarH4
+67213	Winmax Tiger X12	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L6041	Google Play	Tiger X12
+67214	Xiaomi CC11	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L4457	TAC	99001851
+67215	Xiaomi HM Note 2	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/phablet-1.yml#L2171	Google Play	Redmi Note 2
+67216	Xiaomi MI 4LTE	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L5715	Google Play	MI 4W
+67217	X-mobile X63Pro	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-39.yml#L3081	Google Play	X63Pro
+67218	X-TIGI P16	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L6115	Google Play	X_TIGI_Photo P16
+67219	Yunique	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L6203	TAC	91156855
+67220	Yuphoria	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L6221	TAC	91147605
+67221	Yureka	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L6257	Google Play	YUREKA
+67222	Yutopia	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-16.yml#L6311	TAC	91144160
+67223	Zatec WIND	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L7613	Google Play	WIND
+67224	Zatec Zpower 2018	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L6749	Google Play	Zpower_2018
+67225	Zatec Zpower Plus	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-21.yml#L6767	Google Play	Zpower_Plus
+67226	Zebra EC30	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L9223	Google Play	EC30
+67227	Zebra MC330K	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L3453	Google Play	MC33
+67228	Zebra Pollux	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L3563	Google Play	TC75
+67229	Zebra TC15	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9915	Google Play	TC15
+67230	Zebra TC21	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L9019	Google Play	TC21
+67231	Zebra TC51	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L3509	Google Play	TC51
+67232	Zebra TC55	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-33.yml#L1925	Google Play	TC55
+67233	Zebra TC70x	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L3617	Google Play	TC70x
+67234	Zebra Technologies TC52	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L2483	Google Play	TC52
+67235	Zebra Technologies TC57	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L2499	Google Play	TC57
+67236	Zebra Technologies TC77	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-15.yml#L9933	Google Play	TC77
+67237	Zen Admire Duo	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L7245	Google Play	ADMIRE_DUO
+67238	Zen Admire Glory+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L7279	Google Play	ADMIRE GLORY+
+67239	Zen Admire Sense+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L7119	Google Play	ADMIRE_SENSE+
+67240	Zen Admire Swadesh+	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-35.yml#L7263	Google Play	ADMIRE SWADESH+
+67241	Zen Blaze	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-6.yml#L9162	Google Play	CINEMAX_INFINITY_BLAZE
+67242	ZOOMSMART LT600T	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L7895	Google Play	LT600T
+67243	ZTE 5G UG Phone U23	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-38.yml#L7264	Google Play	5G UG Phone U23
+67244	ZTE 5G UG Phone U25	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-41.yml#L6790	Google Play	5G UG Phone U25
+67245	ZTE 9100N	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-34.yml#L3467	Google Play	ZTE 9100N
+67246	ZTE A1R	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-19.yml#L341	Google Play	A1
+67247	ZTE A31 Lite	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-31.yml#L7407	Google Play	ZTE A31 Lite
+67248	ZTE N900D	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L6063	Google Play	ZTE N900D
+67249	ZTE N939Sc	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L933	Google Play	ZTE Blade X9
+67250	ZTE N9511	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L6081	Google Play	ZTE_N9511
+67251	ZTE NE501J	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-25.yml#L6487	Google Play	V5
+67252	ZTE Optus X Max	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L6345	Google Play	Blade A72s
+67253	ZTE Sapphire 3G	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L1361	Google Play	N818S
+67254	ZTE T221	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-28.yml#L1979	Google Play	KIS C341
+67255	ZTE U819	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L2321	Google Play	ZTE U819
+67256	ZTE U960E	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-27.yml#L9315	Google Play	ZTE U960E
+67257	ZTE V769M	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-22.yml#L1061	Google Play	ZTE LEO Q2
+67258	ZTE V813W	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-2.yml#L9950	Google Play	ZTE Blade C2 Plus
+67259	ZTE V865M	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L1955	Google Play	V865M
+67260	ZTE V965	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-36.yml#L9741	Google Play	ZTE V965
+67261	ZTE VERGATARIO 5	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L7033	Google Play	VERGATARIO 5
+67262	ZTE VERGATARIO5PLUS	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-23.yml#L7051	Google Play	VERGATARIO5PLUS
+67263	ZTE X500	https://github.com/matomo-org/device-detector/blob/b8ce4c2b11befb9b99ddc47acb2ae6bf2701aebd/Tests/fixtures/smartphone-17.yml#L2007	Google Play	X500

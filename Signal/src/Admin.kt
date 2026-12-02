@@ -54,6 +54,7 @@ fun updateAdminModels() {
 
 fun settings(): String {
     if (!adminIsOpen) return title("Настройки", "") +
+        (if (window.location.hostname == "signal.invalid") """<a class="settings-entry" href="/preferences"><span>Оформление и ИИ</span><span>→</span></a>""" else "") +
         """<button class="settings-entry" data-act="admin-open"><span>Админ-панель<small>Рубли и коллекция</small></span><span aria-hidden="true">→</span></button>""" +
         btn("settings-memory", "???", "settings-entry mystery-entry")
     val heading = btn("admin-back", "← Настройки", "back-link") + title("Админ-панель", "")
